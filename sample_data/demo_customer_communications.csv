@@ -1,0 +1,8 @@
+customer_name,email_id,mobile_number,company,city,product_interest,customer_status,previous_interactions,last_purchase_date,follow_up_date,email_consent,sms_consent,whatsapp_opt_in,unsubscribe_status,customer_category,lead_score
+Rahul Sharma,rahul.sharma@example-demo.invalid,9876543210,ABC Technologies,Chennai,Industrial packaging machinery,Interested,Requested a quotation,,2026-11-27,Yes,Yes,Yes,No,Manufacturing,86
+Priya Nair,priya.nair@example-demo.invalid,+919811122334,Southern Foods Pvt Ltd,Chennai,Automated carton sealers,Interested,Requested a quotation,2026-10-15,2026-11-26,Yes,No,Yes,No,FMCG,82
+Ananya Verma,ananya.verma@example-demo.invalid,9820011223,Verma Retail Group,Mumbai,CRM Automation,Qualified,Attended product webinar,2026-09-30,2026-11-29,Yes,Yes,No,No,Retail,78
+Vikram Patel,vikram.patel@example-demo.invalid,9725098765,Patel Logistics,Ahmedabad,Warehouse labeling systems,New,,,,No,No,No,No,Logistics,55
+Meera Krishnan,meera.k@example-demo.invalid,9840055667,Kaveri Textiles,Coimbatore,Shrink wrap machines,Converted,Purchased annual plan,2026-08-01,,Yes,Yes,Yes,Yes,Textiles,90
+Bad Email Contact,not-a-valid-email,12345,Invalid Corp,Delhi,Analytics,New,,,,Yes,No,No,No,Other,40
+Rahul Duplicate,rahul.sharma@example-demo.invalid,9876543210,ABC Technologies,Chennai,Industrial packaging machinery,Interested,Requested a quotation,,,Yes,Yes,Yes,No,Manufacturing,86

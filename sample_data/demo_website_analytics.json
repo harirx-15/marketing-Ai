@@ -1,0 +1,602 @@
+[
+  {
+    "date": "2026-09-30",
+    "traffic_source": "Direct",
+    "landing_page": "/demo-request",
+    "sessions": 837,
+    "users": 693,
+    "page_views": 1811,
+    "bounce_rate": 48.0,
+    "conversions": 31
+  },
+  {
+    "date": "2026-10-01",
+    "traffic_source": "Direct",
+    "landing_page": "/demo-request",
+    "sessions": 901,
+    "users": 755,
+    "page_views": 2735,
+    "bounce_rate": 49.0,
+    "conversions": 39
+  },
+  {
+    "date": "2026-10-02",
+    "traffic_source": "Paid Search",
+    "landing_page": "/demo-request",
+    "sessions": 991,
+    "users": 825,
+    "page_views": 2211,
+    "bounce_rate": 55.0,
+    "conversions": 32
+  },
+  {
+    "date": "2026-10-03",
+    "traffic_source": "Organic Search",
+    "landing_page": "/pricing",
+    "sessions": 902,
+    "users": 759,
+    "page_views": 2000,
+    "bounce_rate": 51.6,
+    "conversions": 38
+  },
+  {
+    "date": "2026-10-04",
+    "traffic_source": "Referral",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 994,
+    "users": 826,
+    "page_views": 2851,
+    "bounce_rate": 54.7,
+    "conversions": 34
+  },
+  {
+    "date": "2026-10-05",
+    "traffic_source": "Direct",
+    "landing_page": "/pricing",
+    "sessions": 897,
+    "users": 759,
+    "page_views": 2489,
+    "bounce_rate": 37.4,
+    "conversions": 32
+  },
+  {
+    "date": "2026-10-06",
+    "traffic_source": "Organic Search",
+    "landing_page": "/demo-request",
+    "sessions": 888,
+    "users": 714,
+    "page_views": 2954,
+    "bounce_rate": 36.5,
+    "conversions": 35
+  },
+  {
+    "date": "2026-10-07",
+    "traffic_source": "Referral",
+    "landing_page": "/demo-request",
+    "sessions": 863,
+    "users": 690,
+    "page_views": 2727,
+    "bounce_rate": 53.3,
+    "conversions": 31
+  },
+  {
+    "date": "2026-10-08",
+    "traffic_source": "Organic Search",
+    "landing_page": "/pricing",
+    "sessions": 947,
+    "users": 788,
+    "page_views": 3169,
+    "bounce_rate": 56.2,
+    "conversions": 35
+  },
+  {
+    "date": "2026-10-09",
+    "traffic_source": "Paid Search",
+    "landing_page": "/pricing",
+    "sessions": 834,
+    "users": 722,
+    "page_views": 2317,
+    "bounce_rate": 53.7,
+    "conversions": 34
+  },
+  {
+    "date": "2026-10-10",
+    "traffic_source": "Direct",
+    "landing_page": "/solutions/agency",
+    "sessions": 986,
+    "users": 753,
+    "page_views": 2946,
+    "bounce_rate": 40.7,
+    "conversions": 52
+  },
+  {
+    "date": "2026-10-11",
+    "traffic_source": "Organic Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1027,
+    "users": 787,
+    "page_views": 3412,
+    "bounce_rate": 49.4,
+    "conversions": 54
+  },
+  {
+    "date": "2026-10-12",
+    "traffic_source": "Direct",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1046,
+    "users": 847,
+    "page_views": 2359,
+    "bounce_rate": 54.1,
+    "conversions": 29
+  },
+  {
+    "date": "2026-10-13",
+    "traffic_source": "Referral",
+    "landing_page": "/pricing",
+    "sessions": 904,
+    "users": 702,
+    "page_views": 2164,
+    "bounce_rate": 37.9,
+    "conversions": 37
+  },
+  {
+    "date": "2026-10-14",
+    "traffic_source": "Paid Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 949,
+    "users": 763,
+    "page_views": 2765,
+    "bounce_rate": 55.9,
+    "conversions": 49
+  },
+  {
+    "date": "2026-10-15",
+    "traffic_source": "Paid Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 899,
+    "users": 780,
+    "page_views": 2856,
+    "bounce_rate": 49.3,
+    "conversions": 39
+  },
+  {
+    "date": "2026-10-16",
+    "traffic_source": "Paid Search",
+    "landing_page": "/pricing",
+    "sessions": 990,
+    "users": 754,
+    "page_views": 3312,
+    "bounce_rate": 43.1,
+    "conversions": 42
+  },
+  {
+    "date": "2026-10-17",
+    "traffic_source": "Organic Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1058,
+    "users": 805,
+    "page_views": 2922,
+    "bounce_rate": 42.2,
+    "conversions": 42
+  },
+  {
+    "date": "2026-10-18",
+    "traffic_source": "Organic Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1076,
+    "users": 885,
+    "page_views": 2784,
+    "bounce_rate": 41.7,
+    "conversions": 58
+  },
+  {
+    "date": "2026-10-19",
+    "traffic_source": "Organic Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 932,
+    "users": 741,
+    "page_views": 2615,
+    "bounce_rate": 56.8,
+    "conversions": 37
+  },
+  {
+    "date": "2026-10-20",
+    "traffic_source": "Direct",
+    "landing_page": "/solutions/agency",
+    "sessions": 974,
+    "users": 821,
+    "page_views": 2077,
+    "bounce_rate": 34.7,
+    "conversions": 32
+  },
+  {
+    "date": "2026-10-21",
+    "traffic_source": "Organic Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1013,
+    "users": 844,
+    "page_views": 3020,
+    "bounce_rate": 48.5,
+    "conversions": 48
+  },
+  {
+    "date": "2026-10-22",
+    "traffic_source": "Direct",
+    "landing_page": "/pricing",
+    "sessions": 988,
+    "users": 755,
+    "page_views": 2203,
+    "bounce_rate": 34.4,
+    "conversions": 44
+  },
+  {
+    "date": "2026-10-23",
+    "traffic_source": "Direct",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1149,
+    "users": 950,
+    "page_views": 3534,
+    "bounce_rate": 48.9,
+    "conversions": 57
+  },
+  {
+    "date": "2026-10-24",
+    "traffic_source": "Paid Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 988,
+    "users": 852,
+    "page_views": 2231,
+    "bounce_rate": 54.1,
+    "conversions": 52
+  },
+  {
+    "date": "2026-10-25",
+    "traffic_source": "Paid Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 940,
+    "users": 723,
+    "page_views": 2211,
+    "bounce_rate": 42.0,
+    "conversions": 23
+  },
+  {
+    "date": "2026-10-26",
+    "traffic_source": "Organic Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 989,
+    "users": 805,
+    "page_views": 2594,
+    "bounce_rate": 49.7,
+    "conversions": 47
+  },
+  {
+    "date": "2026-10-27",
+    "traffic_source": "Direct",
+    "landing_page": "/pricing",
+    "sessions": 1154,
+    "users": 894,
+    "page_views": 2866,
+    "bounce_rate": 43.8,
+    "conversions": 60
+  },
+  {
+    "date": "2026-10-28",
+    "traffic_source": "Referral",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1171,
+    "users": 1023,
+    "page_views": 3085,
+    "bounce_rate": 52.1,
+    "conversions": 52
+  },
+  {
+    "date": "2026-10-29",
+    "traffic_source": "Referral",
+    "landing_page": "/pricing",
+    "sessions": 1068,
+    "users": 815,
+    "page_views": 2442,
+    "bounce_rate": 50.0,
+    "conversions": 46
+  },
+  {
+    "date": "2026-10-30",
+    "traffic_source": "Direct",
+    "landing_page": "/solutions/agency",
+    "sessions": 981,
+    "users": 849,
+    "page_views": 3104,
+    "bounce_rate": 40.5,
+    "conversions": 39
+  },
+  {
+    "date": "2026-10-31",
+    "traffic_source": "Paid Search",
+    "landing_page": "/demo-request",
+    "sessions": 1154,
+    "users": 945,
+    "page_views": 2719,
+    "bounce_rate": 55.7,
+    "conversions": 58
+  },
+  {
+    "date": "2026-11-01",
+    "traffic_source": "Referral",
+    "landing_page": "/demo-request",
+    "sessions": 1064,
+    "users": 931,
+    "page_views": 2550,
+    "bounce_rate": 44.1,
+    "conversions": 56
+  },
+  {
+    "date": "2026-11-02",
+    "traffic_source": "Paid Search",
+    "landing_page": "/pricing",
+    "sessions": 1122,
+    "users": 928,
+    "page_views": 2855,
+    "bounce_rate": 36.0,
+    "conversions": 37
+  },
+  {
+    "date": "2026-11-03",
+    "traffic_source": "Direct",
+    "landing_page": "/pricing",
+    "sessions": 1133,
+    "users": 981,
+    "page_views": 3307,
+    "bounce_rate": 45.1,
+    "conversions": 46
+  },
+  {
+    "date": "2026-11-04",
+    "traffic_source": "Paid Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1103,
+    "users": 865,
+    "page_views": 3496,
+    "bounce_rate": 52.2,
+    "conversions": 34
+  },
+  {
+    "date": "2026-11-05",
+    "traffic_source": "Paid Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1240,
+    "users": 1070,
+    "page_views": 3073,
+    "bounce_rate": 53.2,
+    "conversions": 63
+  },
+  {
+    "date": "2026-11-06",
+    "traffic_source": "Organic Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1186,
+    "users": 995,
+    "page_views": 3795,
+    "bounce_rate": 53.5,
+    "conversions": 64
+  },
+  {
+    "date": "2026-11-07",
+    "traffic_source": "Paid Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1116,
+    "users": 908,
+    "page_views": 3688,
+    "bounce_rate": 36.5,
+    "conversions": 41
+  },
+  {
+    "date": "2026-11-08",
+    "traffic_source": "Referral",
+    "landing_page": "/solutions/agency",
+    "sessions": 1163,
+    "users": 915,
+    "page_views": 3713,
+    "bounce_rate": 39.9,
+    "conversions": 42
+  },
+  {
+    "date": "2026-11-09",
+    "traffic_source": "Direct",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1082,
+    "users": 926,
+    "page_views": 3531,
+    "bounce_rate": 45.2,
+    "conversions": 29
+  },
+  {
+    "date": "2026-11-10",
+    "traffic_source": "Direct",
+    "landing_page": "/solutions/agency",
+    "sessions": 1179,
+    "users": 982,
+    "page_views": 3161,
+    "bounce_rate": 48.0,
+    "conversions": 43
+  },
+  {
+    "date": "2026-11-11",
+    "traffic_source": "Paid Search",
+    "landing_page": "/pricing",
+    "sessions": 1106,
+    "users": 903,
+    "page_views": 3498,
+    "bounce_rate": 53.2,
+    "conversions": 52
+  },
+  {
+    "date": "2026-11-12",
+    "traffic_source": "Paid Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1139,
+    "users": 982,
+    "page_views": 2619,
+    "bounce_rate": 51.7,
+    "conversions": 48
+  },
+  {
+    "date": "2026-11-13",
+    "traffic_source": "Organic Search",
+    "landing_page": "/pricing",
+    "sessions": 1150,
+    "users": 966,
+    "page_views": 2796,
+    "bounce_rate": 43.2,
+    "conversions": 46
+  },
+  {
+    "date": "2026-11-14",
+    "traffic_source": "Organic Search",
+    "landing_page": "/pricing",
+    "sessions": 1293,
+    "users": 1118,
+    "page_views": 4374,
+    "bounce_rate": 53.7,
+    "conversions": 66
+  },
+  {
+    "date": "2026-11-15",
+    "traffic_source": "Organic Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1206,
+    "users": 973,
+    "page_views": 3897,
+    "bounce_rate": 43.3,
+    "conversions": 55
+  },
+  {
+    "date": "2026-11-16",
+    "traffic_source": "Paid Search",
+    "landing_page": "/demo-request",
+    "sessions": 1211,
+    "users": 1038,
+    "page_views": 3660,
+    "bounce_rate": 39.5,
+    "conversions": 47
+  },
+  {
+    "date": "2026-11-17",
+    "traffic_source": "Organic Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1177,
+    "users": 985,
+    "page_views": 3958,
+    "bounce_rate": 37.3,
+    "conversions": 38
+  },
+  {
+    "date": "2026-11-18",
+    "traffic_source": "Paid Search",
+    "landing_page": "/demo-request",
+    "sessions": 1160,
+    "users": 1001,
+    "page_views": 2777,
+    "bounce_rate": 34.3,
+    "conversions": 46
+  },
+  {
+    "date": "2026-11-19",
+    "traffic_source": "Paid Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1207,
+    "users": 991,
+    "page_views": 3801,
+    "bounce_rate": 38.0,
+    "conversions": 43
+  },
+  {
+    "date": "2026-11-20",
+    "traffic_source": "Organic Search",
+    "landing_page": "/solutions/agency",
+    "sessions": 1211,
+    "users": 1028,
+    "page_views": 3778,
+    "bounce_rate": 55.4,
+    "conversions": 35
+  },
+  {
+    "date": "2026-11-21",
+    "traffic_source": "Organic Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1330,
+    "users": 1058,
+    "page_views": 3752,
+    "bounce_rate": 45.0,
+    "conversions": 46
+  },
+  {
+    "date": "2026-11-22",
+    "traffic_source": "Organic Search",
+    "landing_page": "/blog/roi-guide",
+    "sessions": 1193,
+    "users": 932,
+    "page_views": 3326,
+    "bounce_rate": 36.2,
+    "conversions": 55
+  },
+  {
+    "date": "2026-11-23",
+    "traffic_source": "Referral",
+    "landing_page": "/solutions/agency",
+    "sessions": 1207,
+    "users": 942,
+    "page_views": 3734,
+    "bounce_rate": 39.0,
+    "conversions": 43
+  },
+  {
+    "date": "2026-11-24",
+    "traffic_source": "Referral",
+    "landing_page": "/pricing",
+    "sessions": 1325,
+    "users": 1036,
+    "page_views": 3638,
+    "bounce_rate": 51.4,
+    "conversions": 34
+  },
+  {
+    "date": "2026-11-25",
+    "traffic_source": "Referral",
+    "landing_page": "/demo-request",
+    "sessions": 1274,
+    "users": 980,
+    "page_views": 4136,
+    "bounce_rate": 50.8,
+    "conversions": 62
+  },
+  {
+    "date": "2026-11-26",
+    "traffic_source": "Referral",
+    "landing_page": "/demo-request",
+    "sessions": 1359,
+    "users": 1142,
+    "page_views": 3781,
+    "bounce_rate": 36.4,
+    "conversions": 60
+  },
+  {
+    "date": "2026-11-27",
+    "traffic_source": "Direct",
+    "landing_page": "/pricing",
+    "sessions": 1301,
+    "users": 1000,
+    "page_views": 4330,
+    "bounce_rate": 54.2,
+    "conversions": 49
+  },
+  {
+    "date": "2026-11-28",
+    "traffic_source": "Organic Search",
+    "landing_page": "/demo-request",
+    "sessions": 1328,
+    "users": 1167,
+    "page_views": 3068,
+    "bounce_rate": 35.2,
+    "conversions": 65
+  }
+]

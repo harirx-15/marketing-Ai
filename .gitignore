@@ -1,0 +1,19 @@
+# Environment & Secrets (never commit API keys or local storage)
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local encrypted secrets, master key, runtime database and logs
+storage/.mf_master.key
+storage/.mf_ai_secrets.enc
+storage/.mf_gmail_smtp_secrets.enc
+storage/marketingflow.db
+storage/*.log

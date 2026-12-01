@@ -1,0 +1,81 @@
+lead_id,lead_name,email,phone,lead_source,lead_status,industry,location,budget,interest,lead_score,follow_up_date,conversion_status
+DEMO-L1001,Sample Prospect 1,prospect1@example-demo.invalid,+91-90000-10001,Google Ads,Contacted,Manufacturing,Delhi,75000,Performance Marketing,45,2026-12-03,No
+DEMO-L1002,Sample Prospect 2,prospect2@example-demo.invalid,+91-90000-10002,Organic Search,Contacted,E-commerce,Bengaluru,75000,CRM Automation,52,2026-11-22,No
+DEMO-L1003,Sample Prospect 3,prospect3@example-demo.invalid,+91-90000-10003,Meta Ads,New,Healthcare,Pune,75000,CRM Automation,38,2026-11-24,No
+DEMO-L1004,Sample Prospect 4,prospect4@example-demo.invalid,+91-90000-10004,Google Ads,Proposal Sent,Manufacturing,Bengaluru,75000,Performance Marketing,73,2026-11-25,No
+DEMO-L1005,Sample Prospect 5,prospect5@example-demo.invalid,+91-90000-10005,Referral,New,E-commerce,Hyderabad,200000,Analytics Retainer,73,2026-11-27,No
+DEMO-L1006,Sample Prospect 6,prospect6@example-demo.invalid,+91-90000-10006,Google Ads,Demo Scheduled,SaaS,Bengaluru,350000,Performance Marketing,98,2026-12-06,No
+DEMO-L1007,Sample Prospect 7,prospect7@example-demo.invalid,+91-90000-10007,Google Ads,Qualified,E-commerce,Hyderabad,45000,Performance Marketing,50,2026-11-28,No
+DEMO-L1008,Sample Prospect 8,prospect8@example-demo.invalid,+91-90000-10008,Referral,Demo Scheduled,SaaS,Pune,120000,Analytics Retainer,62,2026-11-12,No
+DEMO-L1009,Sample Prospect 9,prospect9@example-demo.invalid,+91-90000-10009,Referral,Proposal Sent,Healthcare,Bengaluru,45000,CRM Automation,65,,No
+DEMO-L1010,Sample Prospect 10,prospect10@example-demo.invalid,+91-90000-10010,LinkedIn Ads,Qualified,Hospitality,Pune,200000,Performance Marketing,70,2026-12-05,No
+DEMO-L1011,Sample Prospect 11,prospect11@example-demo.invalid,+91-90000-10011,Organic Search,Contacted,Hospitality,Hyderabad,75000,Analytics Retainer,39,2026-11-10,No
+DEMO-L1012,Sample Prospect 12,prospect12@example-demo.invalid,+91-90000-10012,Meta Ads,Demo Scheduled,SaaS,Bengaluru,25000,CRM Automation,61,2026-12-08,No
+DEMO-L1013,Sample Prospect 13,prospect13@example-demo.invalid,+91-90000-10013,Referral,Lost,Manufacturing,Hyderabad,25000,Performance Marketing,55,2026-11-25,No
+DEMO-L1014,Sample Prospect 14,prospect14@example-demo.invalid,+91-90000-10014,Webinar,Demo Scheduled,Hospitality,Hyderabad,120000,CRM Automation,68,2026-11-22,No
+DEMO-L1015,Sample Prospect 15,prospect15@example-demo.invalid,+91-90000-10015,Google Ads,Contacted,E-commerce,Bengaluru,75000,Performance Marketing,53,2026-11-11,No
+DEMO-L1016,Sample Prospect 16,prospect16@example-demo.invalid,+91-90000-10016,Organic Search,New,Healthcare,Pune,25000,CRM Automation,45,2026-11-25,No
+DEMO-L1017,Sample Prospect 17,prospect17@example-demo.invalid,+91-90000-10017,Google Ads,Contacted,Hospitality,Pune,75000,CRM Automation,58,2026-12-06,No
+DEMO-L1018,Sample Prospect 18,prospect18@example-demo.invalid,+91-90000-10018,Referral,Demo Scheduled,Healthcare,Bengaluru,350000,SEO & Content,98,,No
+DEMO-L1019,Sample Prospect 19,prospect19@example-demo.invalid,+91-90000-10019,Google Ads,Proposal Sent,Healthcare,Bengaluru,350000,Performance Marketing,90,2026-11-18,No
+DEMO-L1020,Sample Prospect 20,prospect20@example-demo.invalid,+91-90000-10020,LinkedIn Ads,Demo Scheduled,Education,Pune,350000,Analytics Retainer,98,2026-11-13,No
+DEMO-L1021,Sample Prospect 21,prospect21@example-demo.invalid,+91-90000-10021,Referral,New,Education,Mumbai,350000,SEO & Content,73,2026-12-06,No
+DEMO-L1022,Sample Prospect 22,prospect22@example-demo.invalid,+91-90000-10022,Organic Search,Lost,Hospitality,Hyderabad,350000,SEO & Content,71,2026-11-19,No
+DEMO-L1023,Sample Prospect 23,prospect23@example-demo.invalid,+91-90000-10023,Organic Search,Qualified,Education,Bengaluru,350000,SEO & Content,98,2026-11-28,No
+DEMO-L1024,Sample Prospect 24,prospect24@example-demo.invalid,+91-90000-10024,Meta Ads,Demo Scheduled,SaaS,Delhi,45000,Analytics Retainer,63,2026-11-21,No
+DEMO-L1025,Sample Prospect 25,prospect25@example-demo.invalid,+91-90000-10025,Referral,New,Education,Mumbai,350000,CRM Automation,93,2026-11-18,No
+DEMO-L1026,Sample Prospect 26,prospect26@example-demo.invalid,+91-90000-10026,Organic Search,New,Education,Bengaluru,25000,Analytics Retainer,34,2026-11-22,No
+DEMO-L1027,Sample Prospect 27,prospect27@example-demo.invalid,+91-90000-10027,Webinar,New,Education,Hyderabad,350000,Analytics Retainer,95,,No
+DEMO-L1028,Sample Prospect 28,prospect28@example-demo.invalid,+91-90000-10028,Google Ads,Qualified,Healthcare,Pune,75000,Analytics Retainer,69,2026-12-02,Yes
+DEMO-L1029,Sample Prospect 29,prospect29@example-demo.invalid,+91-90000-10029,LinkedIn Ads,Demo Scheduled,Healthcare,Mumbai,350000,Performance Marketing,91,2026-11-18,No
+DEMO-L1030,Sample Prospect 30,prospect30@example-demo.invalid,+91-90000-10030,Meta Ads,New,E-commerce,Pune,25000,Analytics Retainer,49,2026-11-16,No
+DEMO-L1031,Sample Prospect 31,prospect31@example-demo.invalid,+91-90000-10031,Organic Search,Demo Scheduled,Manufacturing,Delhi,120000,Performance Marketing,73,2026-11-21,No
+DEMO-L1032,Sample Prospect 32,prospect32@example-demo.invalid,+91-90000-10032,LinkedIn Ads,Proposal Sent,SaaS,Hyderabad,200000,SEO & Content,74,2026-11-26,Yes
+DEMO-L1033,Sample Prospect 33,prospect33@example-demo.invalid,+91-90000-10033,Referral,Qualified,Healthcare,Delhi,120000,Analytics Retainer,74,2026-11-13,No
+DEMO-L1034,Sample Prospect 34,prospect34@example-demo.invalid,+91-90000-10034,Google Ads,New,SaaS,Delhi,75000,SEO & Content,41,2026-12-08,No
+DEMO-L1035,Sample Prospect 35,prospect35@example-demo.invalid,+91-90000-10035,Meta Ads,Contacted,Healthcare,Bengaluru,75000,Performance Marketing,38,2026-11-20,No
+DEMO-L1036,Sample Prospect 36,prospect36@example-demo.invalid,+91-90000-10036,Google Ads,Lost,SaaS,Bengaluru,75000,SEO & Content,53,,No
+DEMO-L1037,Sample Prospect 37,prospect37@example-demo.invalid,+91-90000-10037,Referral,Lost,Hospitality,Pune,75000,Analytics Retainer,43,2026-11-08,No
+DEMO-L1038,Sample Prospect 38,prospect38@example-demo.invalid,+91-90000-10038,Organic Search,Qualified,SaaS,Mumbai,25000,Analytics Retainer,76,2026-12-03,Yes
+DEMO-L1039,Sample Prospect 39,prospect39@example-demo.invalid,+91-90000-10039,Google Ads,Demo Scheduled,SaaS,Mumbai,200000,Analytics Retainer,98,2026-11-21,No
+DEMO-L1040,Sample Prospect 40,prospect40@example-demo.invalid,+91-90000-10040,Referral,Qualified,Hospitality,Mumbai,120000,Performance Marketing,65,2026-11-16,No
+DEMO-L1041,Sample Prospect 41,prospect41@example-demo.invalid,+91-90000-10041,Meta Ads,Contacted,Hospitality,Pune,120000,Analytics Retainer,43,2026-12-03,No
+DEMO-L1042,Sample Prospect 42,prospect42@example-demo.invalid,+91-90000-10042,Webinar,Qualified,Education,Hyderabad,350000,Analytics Retainer,97,2026-12-02,Yes
+DEMO-L1043,Sample Prospect 43,prospect43@example-demo.invalid,+91-90000-10043,Webinar,Contacted,Healthcare,Hyderabad,200000,CRM Automation,63,2026-11-22,No
+DEMO-L1044,Sample Prospect 44,prospect44@example-demo.invalid,+91-90000-10044,Google Ads,Demo Scheduled,SaaS,Delhi,25000,Analytics Retainer,69,2026-11-09,No
+DEMO-L1045,Sample Prospect 45,prospect45@example-demo.invalid,+91-90000-10045,Google Ads,Lost,SaaS,Bengaluru,350000,Performance Marketing,70,,No
+DEMO-L1046,Sample Prospect 46,prospect46@example-demo.invalid,+91-90000-10046,Referral,Lost,Education,Pune,200000,Analytics Retainer,61,2026-11-13,No
+DEMO-L1047,Sample Prospect 47,prospect47@example-demo.invalid,+91-90000-10047,Webinar,Proposal Sent,SaaS,Mumbai,120000,Performance Marketing,70,2026-11-08,No
+DEMO-L1048,Sample Prospect 48,prospect48@example-demo.invalid,+91-90000-10048,Google Ads,Lost,Education,Pune,45000,Performance Marketing,49,2026-11-24,No
+DEMO-L1049,Sample Prospect 49,prospect49@example-demo.invalid,+91-90000-10049,Meta Ads,Contacted,Hospitality,Mumbai,120000,CRM Automation,58,2026-12-04,No
+DEMO-L1050,Sample Prospect 50,prospect50@example-demo.invalid,+91-90000-10050,Organic Search,Proposal Sent,Hospitality,Bengaluru,75000,Analytics Retainer,72,2026-11-21,Yes
+DEMO-L1051,Sample Prospect 51,prospect51@example-demo.invalid,+91-90000-10051,Google Ads,Qualified,Education,Mumbai,120000,SEO & Content,65,2026-11-17,No
+DEMO-L1052,Sample Prospect 52,prospect52@example-demo.invalid,+91-90000-10052,Google Ads,Proposal Sent,E-commerce,Pune,200000,Performance Marketing,97,2026-11-30,Yes
+DEMO-L1053,Sample Prospect 53,prospect53@example-demo.invalid,+91-90000-10053,Organic Search,Demo Scheduled,Education,Hyderabad,120000,CRM Automation,60,2026-11-23,No
+DEMO-L1054,Sample Prospect 54,prospect54@example-demo.invalid,+91-90000-10054,Webinar,Demo Scheduled,Healthcare,Hyderabad,120000,Performance Marketing,87,,No
+DEMO-L1055,Sample Prospect 55,prospect55@example-demo.invalid,+91-90000-10055,Google Ads,Proposal Sent,SaaS,Mumbai,200000,CRM Automation,88,2026-11-27,Yes
+DEMO-L1056,Sample Prospect 56,prospect56@example-demo.invalid,+91-90000-10056,Meta Ads,Demo Scheduled,Manufacturing,Pune,200000,SEO & Content,94,2026-11-08,No
+DEMO-L1057,Sample Prospect 57,prospect57@example-demo.invalid,+91-90000-10057,Meta Ads,Demo Scheduled,Hospitality,Pune,75000,SEO & Content,59,2026-11-27,No
+DEMO-L1058,Sample Prospect 58,prospect58@example-demo.invalid,+91-90000-10058,Referral,Contacted,Hospitality,Pune,200000,CRM Automation,77,2026-11-28,No
+DEMO-L1059,Sample Prospect 59,prospect59@example-demo.invalid,+91-90000-10059,Google Ads,New,Manufacturing,Delhi,75000,CRM Automation,35,2026-11-23,No
+DEMO-L1060,Sample Prospect 60,prospect60@example-demo.invalid,+91-90000-10060,Referral,Contacted,E-commerce,Bengaluru,75000,SEO & Content,45,2026-11-11,No
+DEMO-L1061,Sample Prospect 61,prospect61@example-demo.invalid,+91-90000-10061,LinkedIn Ads,New,SaaS,Mumbai,200000,Analytics Retainer,66,2026-11-15,No
+DEMO-L1062,Sample Prospect 62,prospect62@example-demo.invalid,+91-90000-10062,Organic Search,Qualified,Education,Mumbai,75000,Analytics Retainer,63,2026-11-16,No
+DEMO-L1063,Sample Prospect 63,prospect63@example-demo.invalid,+91-90000-10063,Meta Ads,Contacted,Healthcare,Pune,350000,CRM Automation,90,,No
+DEMO-L1064,Sample Prospect 64,prospect64@example-demo.invalid,+91-90000-10064,Organic Search,Proposal Sent,SaaS,Pune,45000,SEO & Content,61,2026-11-16,No
+DEMO-L1065,Sample Prospect 65,prospect65@example-demo.invalid,+91-90000-10065,LinkedIn Ads,Qualified,Manufacturing,Delhi,75000,SEO & Content,61,2026-11-22,No
+DEMO-L1066,Sample Prospect 66,prospect66@example-demo.invalid,+91-90000-10066,Meta Ads,Demo Scheduled,E-commerce,Bengaluru,75000,CRM Automation,62,2026-12-03,No
+DEMO-L1067,Sample Prospect 67,prospect67@example-demo.invalid,+91-90000-10067,Organic Search,Demo Scheduled,E-commerce,Hyderabad,75000,Analytics Retainer,75,2026-11-19,No
+DEMO-L1068,Sample Prospect 68,prospect68@example-demo.invalid,+91-90000-10068,Referral,Proposal Sent,Healthcare,Pune,75000,CRM Automation,54,2026-11-11,No
+DEMO-L1069,Sample Prospect 69,prospect69@example-demo.invalid,+91-90000-10069,Google Ads,Proposal Sent,Hospitality,Bengaluru,120000,CRM Automation,61,2026-12-01,No
+DEMO-L1070,Sample Prospect 70,prospect70@example-demo.invalid,+91-90000-10070,LinkedIn Ads,New,Education,Delhi,120000,Analytics Retainer,54,2026-12-08,No
+DEMO-L1071,Sample Prospect 71,prospect71@example-demo.invalid,+91-90000-10071,Webinar,New,SaaS,Pune,75000,Performance Marketing,56,2026-11-21,No
+DEMO-L1072,Sample Prospect 72,prospect72@example-demo.invalid,+91-90000-10072,Google Ads,Demo Scheduled,Education,Pune,75000,SEO & Content,67,,No
+DEMO-L1073,Sample Prospect 73,prospect73@example-demo.invalid,+91-90000-10073,Meta Ads,Qualified,Manufacturing,Pune,200000,Analytics Retainer,75,2026-11-14,Yes
+DEMO-L1074,Sample Prospect 74,prospect74@example-demo.invalid,+91-90000-10074,Meta Ads,New,Healthcare,Pune,25000,CRM Automation,31,2026-11-17,No
+DEMO-L1075,Sample Prospect 75,prospect75@example-demo.invalid,+91-90000-10075,LinkedIn Ads,Lost,Education,Pune,75000,CRM Automation,63,2026-11-18,No
+DEMO-L1076,Sample Prospect 76,prospect76@example-demo.invalid,+91-90000-10076,Organic Search,Qualified,Hospitality,Mumbai,200000,Analytics Retainer,88,2026-11-08,Yes
+DEMO-L1077,Sample Prospect 77,prospect77@example-demo.invalid,+91-90000-10077,LinkedIn Ads,Qualified,Manufacturing,Hyderabad,200000,Analytics Retainer,76,2026-11-12,No
+DEMO-L1078,Sample Prospect 78,prospect78@example-demo.invalid,+91-90000-10078,Organic Search,Contacted,E-commerce,Hyderabad,350000,CRM Automation,80,2026-12-03,No
+DEMO-L1079,Sample Prospect 79,prospect79@example-demo.invalid,+91-90000-10079,Webinar,Proposal Sent,Healthcare,Pune,25000,Analytics Retainer,77,2026-11-20,No
+DEMO-L1080,Sample Prospect 80,prospect80@example-demo.invalid,+91-90000-10080,Meta Ads,Proposal Sent,E-commerce,Delhi,200000,SEO & Content,95,2026-12-03,No

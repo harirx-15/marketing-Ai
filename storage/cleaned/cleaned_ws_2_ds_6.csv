@@ -1,0 +1,301 @@
+customer_id,customer_name,email_address,mobile_number,company_name,city,product_interest,customer_status,lead_source,lead_score,last_interaction_date,last_purchase_date,email_consent,sms_consent,whatsapp_opt_in,unsubscribed,do_not_contact,preferred_channel,created_date
+CUST0001,Ananya Sharma,ananya.sharma1@example.com,919818032585.0,Evergreen Retail,Hyderabad,Cloud Services,No Response,Instagram,80,2026-03-28,,no,no,no,no,no,SMS,2025-10-30
+CUST0002,Ananya Pillai,ananya.pillai2@example.com,919848971370.0,Indigo Exports,Bengaluru,Food Processing Equipment,No Response,Google Ads,87,2025-03-01,,no,yes,yes,no,no,Email,2026-04-27
+CUST0003,Rahul Kumar,rahul.kumar3@example.com,919818475961.0,Indigo Exports,Chennai,Cloud Services,Interested,Email,59,2026-11-05,,yes,yes,yes,no,no,SMS,2026-05-23
+CUST0004,Maya Rao,maya.rao4@example.com,919878502572.0,Horizon Systems,Pune,Industrial Packaging,Interested,Instagram,75,2026-06-27,,yes,yes,no,no,no,SMS,2025-12-21
+CUST0005,Sara Nair,sara.nair5@example.com,919821530226.0,Crescent Foods,Hyderabad,Education Services,Qualified,Google Ads,86,2025-11-07,,yes,no,no,no,no,Email,2025-12-12
+CUST0006,Aditya Iyer,aditya.iyer6@example.com,919843371821.0,FutureTech Solutions,Pune,Industrial Packaging,Qualified,Email,30,2026-10-02,,yes,no,yes,no,no,WhatsApp,2026-06-24
+CUST0007,Maya Iyer,maya.iyer7@example.com,919867947860.0,Bluewave Technologies,Pune,Education Services,Customer,Referral,49,2026-07-22,2026-01-12,yes,yes,yes,no,no,Email,2025-11-02
+CUST0008,Rahul Sharma,rahul.sharma8@example.com,919850541359.0,Delta Manufacturing,Pune,CRM Software,No Response,Instagram,34,2025-03-05,,no,yes,no,no,no,Email,2026-01-18
+CUST0009,Aditya Patel,aditya.patel9@example.com,919815743552.0,FutureTech Solutions,Mumbai,Education Services,Customer,LinkedIn,87,2026-07-26,2025-07-10,no,yes,no,no,no,Email,2026-03-12
+CUST0010,Rohan Menon,rohan.menon10@example.com,919824870616.0,Bluewave Technologies,Mumbai,Cloud Services,No Response,Instagram,79,2026-04-29,,yes,no,yes,no,no,WhatsApp,2025-09-02
+CUST0011,Aditya Patel,aditya.patel11@example.com,919816112800.0,Indigo Exports,Hyderabad,Education Services,No Response,Google Ads,97,2025-11-04,,yes,no,yes,no,no,Email,2026-09-09
+CUST0012,Diya Nair,diya.nair12@example.com,919871012710.0,Evergreen Retail,Bengaluru,Cloud Services,Customer,Referral,81,2026-06-09,2025-05-15,yes,yes,no,no,no,SMS,2025-09-09
+CUST0013,Vikram Kumar,vikram.kumar13@example.com,919852004889.0,Horizon Systems,Delhi,E-commerce Solutions,No Response,Instagram,57,2025-01-31,,yes,yes,no,yes,no,WhatsApp,2026-01-13
+CUST0014,Arjun Kumar,arjun.kumar14@example.com,919823886054.0,Indigo Exports,Pune,Food Processing Equipment,No Response,Referral,78,2026-04-17,,yes,yes,yes,no,no,WhatsApp,2026-09-29
+CUST0015,Nila Kumar,nila.kumar15@example.com,919877028593.0,Indigo Exports,Kochi,CRM Software,Interested,Google Ads,46,2026-10-30,,no,no,yes,no,no,Email,2025-10-11
+CUST0016,Arjun Pillai,arjun.pillai16@example.com,919839324281.0,Greenfield Education,Bengaluru,Food Processing Equipment,Interested,Website,91,2025-09-13,,no,no,no,no,no,SMS,2025-02-22
+CUST0017,Harish Das,harish.das17@example.com,919852260022.0,Indigo Exports,Chennai,CRM Software,Qualified,Email,82,2025-05-11,,yes,yes,no,no,no,SMS,2025-11-16
+CUST0018,Rohan Pillai,rohan.invalid17,919821692935.0,Bluewave Technologies,Pune,Food Processing Equipment,Qualified,Instagram,73,2025-11-25,,yes,yes,yes,no,no,WhatsApp,2025-08-16
+CUST0019,Aarav Menon,aarav.menon19@example.com,919830421841.0,Evergreen Retail,Mumbai,CRM Software,No Response,Email,62,2026-04-08,,yes,yes,yes,no,no,WhatsApp,2026-10-11
+CUST0020,Sanjay Singh,sanjay.singh20@example.com,919849343672.0,Crescent Foods,Coimbatore,Digital Marketing,Interested,Referral,28,2026-07-29,,yes,no,no,no,no,SMS,2026-03-11
+CUST0021,Aarav Singh,aarav.singh21@example.com,919873023858.0,Horizon Systems,Chennai,CRM Software,Qualified,LinkedIn,23,2025-08-04,,yes,no,no,no,no,WhatsApp,2026-06-14
+CUST0022,Isha Sharma,isha.sharma22@example.com,919884903381.0,Jupiter Logistics,Bengaluru,CRM Software,Interested,Email,51,2026-07-10,,no,yes,yes,no,no,WhatsApp,2026-08-04
+CUST0023,Rahul Das,rahul.das23@example.com,919844873053.0,Crescent Foods,Kochi,Digital Marketing,Interested,LinkedIn,91,2025-07-18,,no,yes,yes,no,no,SMS,2025-06-15
+CUST0024,Tara Rao,tara.rao24@example.com,919871424594.0,Indigo Exports,Hyderabad,Office Furniture,Interested,Website,69,2025-04-07,,yes,yes,no,no,no,SMS,2026-07-29
+CUST0025,Nila Mehta,nila.mehta25@example.com,919882440919.0,Horizon Systems,Bengaluru,Cloud Services,Inactive,Instagram,15,2026-07-04,,yes,no,no,no,no,Email,2026-06-27
+CUST0026,Vikram Sharma,vikram.sharma26@example.com,919880232787.0,Indigo Exports,Hyderabad,Cloud Services,Inactive,Google Ads,71,2025-11-22,,yes,no,yes,no,no,Email,2026-05-02
+CUST0027,Diya Kumar,diya.kumar27@example.com,919834940945.0,Apex Industries,Coimbatore,CRM Software,New Lead,Referral,81,2026-01-19,,yes,yes,yes,no,no,Email,2025-11-13
+CUST0028,Rohan Pillai,rohan.pillai28@example.com,919855504562.0,Delta Manufacturing,Mumbai,E-commerce Solutions,Customer,Instagram,63,2025-01-26,2025-04-07,yes,yes,no,no,no,WhatsApp,2025-06-19
+CUST0029,Sara Kumar,sara.kumar29@example.com,919820307706.0,Bluewave Technologies,Delhi,Education Services,New Lead,Website,52,2026-04-07,,no,yes,no,no,no,WhatsApp,2026-03-28
+CUST0030,Harish Menon,harish.menon30@example.com,919852398658.0,Bluewave Technologies,Chennai,Food Processing Equipment,New Lead,Email,87,2026-01-26,,no,no,yes,no,no,WhatsApp,2025-02-24
+CUST0031,Ananya Kumar,ananya.kumar31@example.com,919878849896.0,Delta Manufacturing,Kochi,Digital Marketing,Interested,Website,63,2026-03-14,,yes,no,yes,no,no,Email,2026-01-26
+CUST0032,Rohan Mehta,rohan.mehta32@example.com,919859822145.0,Bluewave Technologies,Kochi,CRM Software,Interested,Google Ads,22,2026-01-21,,yes,yes,no,no,no,SMS,2026-07-03
+CUST0033,Maya Sharma,maya.sharma33@example.com,919837355508.0,Delta Manufacturing,Mumbai,Food Processing Equipment,New Lead,Website,66,2025-01-22,,yes,yes,no,no,no,WhatsApp,2025-08-28
+CUST0034,Kavin Rao,kavin.rao34@example.com,919852329340.0,Crescent Foods,Delhi,Industrial Packaging,New Lead,Website,98,2025-05-29,,yes,yes,yes,no,no,WhatsApp,2025-07-10
+CUST0035,Harish Patel,harish.patel35@example.com,919846767577.0,Indigo Exports,Kochi,Digital Marketing,Customer,Instagram,99,2026-08-12,2025-01-24,yes,no,yes,no,no,WhatsApp,2025-06-11
+CUST0036,Kavin Sharma,kavin.sharma36@example.com,919883950699.0,Indigo Exports,Chennai,Education Services,Inactive,Google Ads,19,2026-08-14,,no,no,no,no,no,Email,2025-07-14
+CUST0037,Naveen Mehta,naveen.mehta37@example.com,919892588690.0,Indigo Exports,Mumbai,Industrial Packaging,Inactive,Referral,39,2025-10-27,,no,yes,no,no,no,Email,2026-04-02
+CUST0038,Meera Iyer,meera.iyer38@example.com,919821365266.0,Bluewave Technologies,Hyderabad,Food Processing Equipment,Inactive,Google Ads,62,2025-12-15,,yes,yes,yes,no,no,SMS,2026-06-25
+CUST0039,Isha Singh,isha.singh39@example.com,919899649620.0,Apex Industries,Bengaluru,Food Processing Equipment,Inactive,Email,71,2025-10-10,,yes,yes,yes,no,no,SMS,2025-10-08
+CUST0040,Naveen Das,naveen.das40@example.com,919847616286.0,Evergreen Retail,Hyderabad,Education Services,Qualified,Instagram,84,2025-08-10,,yes,no,no,no,no,WhatsApp,2025-04-26
+CUST0041,Aditya Reddy,aditya.reddy41@example.com,919840086229.0,Evergreen Retail,Kochi,Education Services,No Response,Google Ads,16,2025-03-15,,yes,no,no,no,no,Email,2025-03-04
+CUST0042,Harish Singh,harish.singh42@example.com,919879439716.0,Bluewave Technologies,Bengaluru,Cloud Services,Inactive,Referral,76,2026-04-26,,yes,yes,yes,no,no,WhatsApp,2025-11-15
+CUST0043,Arjun Nair,arjun.nair43@example.com,919874535265.0,Delta Manufacturing,Coimbatore,Office Furniture,New Lead,Instagram,28,2026-09-14,,no,yes,yes,no,no,WhatsApp,2025-12-12
+CUST0044,Maya Menon,maya.menon44@example.com,919894424624.0,Jupiter Logistics,Chennai,Office Furniture,Qualified,Email,27,2025-12-10,,no,yes,no,no,no,Email,2026-04-26
+CUST0045,Arjun Patel,arjun.patel45@example.com,919854606327.0,Bluewave Technologies,Mumbai,Office Furniture,New Lead,LinkedIn,52,2025-04-25,,yes,no,no,no,no,SMS,2025-09-20
+CUST0046,Kavin Menon,kavin.menon46@example.com,919831488963.0,Delta Manufacturing,Pune,E-commerce Solutions,Qualified,LinkedIn,40,2026-04-17,,yes,no,yes,no,yes,Email,2026-03-11
+CUST0047,Rahul Pillai,rahul.pillai47@example.com,919864647678.0,Evergreen Retail,Chennai,Industrial Packaging,Customer,LinkedIn,45,2026-10-25,2025-03-02,yes,yes,yes,no,no,Email,2025-08-25
+CUST0048,Rohan Reddy,rohan.reddy48@example.com,919820620531.0,Horizon Systems,Delhi,Industrial Packaging,No Response,Google Ads,43,2026-10-26,,yes,yes,no,no,no,Email,2025-09-10
+CUST0049,Arjun Das,arjun.das49@example.com,919891772261.0,FutureTech Solutions,Mumbai,Food Processing Equipment,New Lead,Instagram,57,2026-04-28,,yes,yes,no,no,no,Email,2025-11-12
+CUST0050,Priya Nair,priya.nair50@example.com,919833928296.0,FutureTech Solutions,Hyderabad,Cloud Services,New Lead,Email,79,2026-10-31,,no,no,yes,no,no,Email,2025-07-01
+CUST0051,Nila Das,nila.das51@example.com,919880087580.0,Jupiter Logistics,Mumbai,Cloud Services,Customer,Instagram,37,2026-05-10,2026-06-29,no,no,yes,no,no,Email,2025-11-07
+CUST0052,Sara Sharma,sara.sharma52@example.com,919876322763.0,FutureTech Solutions,Delhi,Cloud Services,Interested,LinkedIn,38,2025-02-24,,yes,yes,no,no,no,Email,2025-03-08
+CUST0053,Ananya Rao,ananya.rao53@example.com,919850232134.0,Horizon Systems,Hyderabad,Cloud Services,New Lead,Website,91,2025-03-30,,yes,yes,no,no,no,WhatsApp,2025-11-11
+CUST0054,Priya Kumar,priya.kumar54@example.com,919873362884.0,Apex Industries,Hyderabad,Food Processing Equipment,Interested,LinkedIn,32,2026-05-13,,yes,yes,yes,no,no,WhatsApp,2025-07-31
+CUST0055,Rahul Patel,rahul.patel55@example.com,919882779466.0,Indigo Exports,Delhi,Education Services,Qualified,Google Ads,64,2026-01-13,,yes,no,yes,no,no,Email,2025-05-02
+CUST0056,Rohan Reddy,rohan.reddy56@example.com,919851688531.0,Evergreen Retail,Chennai,CRM Software,Inactive,Referral,87,2025-01-14,,yes,no,no,no,no,WhatsApp,2026-06-08
+CUST0057,Nila Menon,nila.menon57@example.com,919854348614.0,Greenfield Education,Bengaluru,Food Processing Equipment,Qualified,Referral,76,2026-04-03,,no,yes,no,no,no,Email,2025-10-26
+CUST0058,Rohan Sharma,rohan.sharma58@example.com,919837780047.0,Greenfield Education,Chennai,Cloud Services,No Response,LinkedIn,68,2025-04-07,,no,yes,yes,no,no,WhatsApp,2026-02-08
+CUST0059,Rahul Pillai,rahul.pillai59@example.com,919818522522.0,Jupiter Logistics,Coimbatore,CRM Software,Qualified,Email,70,2026-03-10,,yes,yes,yes,no,no,WhatsApp,2025-02-28
+CUST0060,Sanjay Patel,sanjay.patel60@example.com,919878173909.0,Greenfield Education,Coimbatore,Food Processing Equipment,No Response,Email,50,2026-06-27,,yes,no,no,no,no,WhatsApp,2025-01-29
+CUST0061,Maya Reddy,maya.reddy61@example.com,919826151084.0,Greenfield Education,Delhi,Digital Marketing,Interested,Referral,56,2025-05-10,,yes,no,no,no,no,SMS,2025-08-16
+CUST0062,Priya Rao,priya.rao62@example.com,919869453913.0,Apex Industries,Pune,Office Furniture,Inactive,Instagram,27,2026-04-13,,yes,yes,yes,no,no,WhatsApp,2025-03-13
+CUST0063,Naveen Singh,naveen.singh63@example.com,919825766665.0,FutureTech Solutions,Kochi,E-commerce Solutions,No Response,Website,64,2026-07-02,,yes,yes,yes,no,no,SMS,2025-04-28
+CUST0064,Kavin Das,kavin.das64@example.com,919836999350.0,Crescent Foods,Bengaluru,Office Furniture,Customer,Referral,93,2026-11-14,2026-02-05,no,yes,no,no,no,SMS,2025-11-05
+CUST0065,Tara Nair,tara.nair65@example.com,919841218282.0,Delta Manufacturing,Pune,Cloud Services,New Lead,Instagram,67,2026-02-12,,no,no,no,no,no,Email,2025-07-23
+CUST0066,Aarav Sharma,aarav.sharma66@example.com,919812052348.0,Horizon Systems,Bengaluru,E-commerce Solutions,Interested,Website,27,2026-10-24,,yes,no,yes,no,no,SMS,2025-10-16
+CUST0067,Naveen Kumar,naveen.kumar67@example.com,919853407308.0,Greenfield Education,Kochi,Food Processing Equipment,No Response,Instagram,54,2026-06-25,,yes,yes,yes,no,no,Email,2025-02-14
+CUST0068,Aarav Iyer,aarav.iyer68@example.com,919817445699.0,Delta Manufacturing,Mumbai,E-commerce Solutions,Customer,Google Ads,38,2025-12-02,2026-04-09,yes,yes,no,no,no,SMS,2025-12-05
+CUST0069,Isha Iyer,isha.iyer69@example.com,919849705126.0,Crescent Foods,Kochi,Education Services,Customer,Website,94,2025-04-22,2026-01-30,yes,yes,no,no,no,SMS,2026-01-10
+CUST0070,Sanjay Rao,sanjay.rao70@example.com,919852614045.0,Horizon Systems,Mumbai,E-commerce Solutions,Inactive,Website,83,2025-07-04,,yes,no,yes,no,no,WhatsApp,2026-10-21
+CUST0071,Isha Pillai,isha.pillai71@example.com,919839841209.0,Indigo Exports,Kochi,Cloud Services,Qualified,LinkedIn,61,2025-12-26,,no,no,yes,no,no,WhatsApp,2026-08-10
+CUST0072,Rahul Menon,rahul.menon72@example.com,919849502030.0,Delta Manufacturing,Pune,Education Services,Qualified,LinkedIn,39,2025-01-15,,no,yes,no,yes,no,SMS,2025-09-08
+CUST0073,Rahul Reddy,rahul.reddy73@example.com,919884366272.0,Delta Manufacturing,Delhi,Digital Marketing,Interested,Email,15,2026-09-11,,yes,yes,no,no,no,Email,2026-01-10
+CUST0074,Rahul Rao,rahul.rao74@example.com,919822622417.0,FutureTech Solutions,Kochi,Food Processing Equipment,Customer,Google Ads,40,2026-01-18,2025-08-06,yes,yes,yes,no,no,Email,2025-03-16
+CUST0075,Sara Rao,sara.rao75@example.com,919869938998.0,Apex Industries,Delhi,E-commerce Solutions,Inactive,Google Ads,72,2025-03-24,,yes,no,yes,no,no,WhatsApp,2025-07-14
+CUST0076,Priya Rao,priya.rao76@example.com,919831948592.0,Indigo Exports,Hyderabad,E-commerce Solutions,Customer,Instagram,71,2026-05-19,2026-05-17,yes,no,no,no,no,WhatsApp,2026-10-10
+CUST0077,Sara Mehta,sara.mehta77@example.com,919879178273.0,Greenfield Education,Coimbatore,Food Processing Equipment,New Lead,Email,42,2025-03-16,,yes,yes,no,no,no,Email,2026-03-01
+CUST0078,Harish Reddy,harish.reddy78@example.com,919892441065.0,Indigo Exports,Chennai,Food Processing Equipment,Inactive,Referral,97,2025-06-08,,no,yes,yes,no,no,SMS,2025-06-13
+CUST0079,Aarav Iyer,aarav.iyer79@example.com,919822713593.0,Greenfield Education,Mumbai,E-commerce Solutions,No Response,Instagram,62,2026-01-13,,no,yes,yes,no,no,Email,2025-09-13
+CUST0080,Rohan Rao,rohan.rao80@example.com,919837895989.0,Delta Manufacturing,Kochi,Education Services,Qualified,LinkedIn,85,2025-11-14,,yes,no,no,no,no,WhatsApp,2026-07-12
+CUST0081,Rohan Rao,rohan.rao81@example.com,919896689067.0,Bluewave Technologies,Kochi,Industrial Packaging,Qualified,Email,41,2025-05-20,,yes,no,no,no,no,SMS,2026-10-20
+CUST0082,Diya Nair,diya.nair82@example.com,919867134797.0,Bluewave Technologies,Chennai,Industrial Packaging,Interested,Instagram,39,2026-03-06,,yes,yes,yes,no,no,Email,2025-12-22
+CUST0083,Aarav Singh,aarav.singh83@example.com,919891497896.0,Delta Manufacturing,Mumbai,E-commerce Solutions,Interested,Email,36,2026-11-16,,yes,yes,yes,no,no,Email,2026-10-08
+CUST0084,Naveen Kumar,naveen.kumar84@example.com,919826263179.0,Evergreen Retail,Coimbatore,Digital Marketing,Customer,Referral,28,2026-01-03,2025-01-31,yes,yes,no,no,no,SMS,2025-07-26
+CUST0085,Ananya Reddy,ananya.reddy85@example.com,919849158734.0,Bluewave Technologies,Chennai,Office Furniture,Qualified,Referral,97,2026-11-16,,no,no,no,no,no,SMS,2025-04-15
+CUST0086,Aditya Rao,aditya.rao86@example.com,919890250953.0,Delta Manufacturing,Bengaluru,Cloud Services,No Response,Google Ads,22,2026-06-01,,no,no,yes,no,no,SMS,2026-08-07
+CUST0087,Priya Pillai,priya.pillai87@example.com,919890171323.0,Bluewave Technologies,Chennai,Education Services,Inactive,Referral,33,2026-09-09,,yes,yes,yes,no,no,WhatsApp,2025-03-22
+CUST0088,Nila Iyer,nila.iyer88@example.com,919856697251.0,FutureTech Solutions,Chennai,Food Processing Equipment,Inactive,Website,54,2025-08-06,,yes,yes,no,no,no,Email,2025-01-16
+CUST0089,Sara Nair,sara.invalid88,919879481118.0,Horizon Systems,Mumbai,Food Processing Equipment,No Response,Instagram,43,2026-04-02,,yes,yes,no,no,no,SMS,2025-10-11
+CUST0090,Sanjay Pillai,sanjay.pillai90@example.com,919843629195.0,Jupiter Logistics,Kochi,E-commerce Solutions,Qualified,Website,90,2025-03-07,,yes,no,yes,no,no,SMS,2026-05-24
+CUST0091,Naveen Patel,naveen.patel91@example.com,919877211064.0,Delta Manufacturing,Bengaluru,Office Furniture,Qualified,Website,47,2025-07-01,,yes,no,yes,no,no,Email,2025-01-04
+CUST0092,Harish Singh,harish.singh92@example.com,919894313182.0,Greenfield Education,Coimbatore,Industrial Packaging,Inactive,Website,95,2025-06-16,,no,yes,no,no,no,WhatsApp,2025-01-23
+CUST0093,Meera Mehta,meera.mehta93@example.com,919821048213.0,FutureTech Solutions,Pune,Education Services,Interested,LinkedIn,20,2026-07-28,,no,yes,no,no,no,SMS,2026-09-08
+CUST0094,Rohan Das,rohan.das94@example.com,919823795588.0,Indigo Exports,Hyderabad,CRM Software,New Lead,Instagram,78,2025-05-04,,yes,yes,yes,no,no,SMS,2025-09-11
+CUST0095,Sara Mehta,sara.mehta95@example.com,919863944450.0,Delta Manufacturing,Kochi,E-commerce Solutions,Inactive,Website,76,2026-08-27,,yes,no,yes,no,no,Email,2025-01-31
+CUST0096,Rahul Patel,rahul.patel96@example.com,919827679119.0,Greenfield Education,Hyderabad,Office Furniture,Interested,Email,38,2025-08-03,,yes,no,no,no,no,SMS,2026-11-20
+CUST0097,Nila Mehta,nila.mehta97@example.com,919879966434.0,Indigo Exports,Coimbatore,Food Processing Equipment,Inactive,Email,42,2026-11-02,,yes,yes,no,no,no,SMS,2025-12-11
+CUST0098,Vikram Nair,vikram.nair98@example.com,919855066706.0,Horizon Systems,Pune,Office Furniture,No Response,LinkedIn,51,2025-04-10,,yes,yes,yes,no,no,Email,2026-10-07
+CUST0099,Ananya Menon,ananya.menon99@example.com,919811254265.0,FutureTech Solutions,Bengaluru,Digital Marketing,Interested,Instagram,29,2025-06-08,,no,yes,yes,no,no,Email,2025-07-12
+CUST0100,Kavya Patel,kavya.patel100@example.com,919821863999.0,Jupiter Logistics,Pune,CRM Software,No Response,Instagram,16,2026-04-13,,no,no,no,no,no,WhatsApp,2026-10-31
+CUST0101,Isha Nair,isha.nair101@example.com,919820964925.0,Evergreen Retail,Chennai,Digital Marketing,Interested,LinkedIn,40,2025-12-16,,yes,no,no,no,no,Email,2026-10-02
+CUST0102,Diya Das,diya.das102@example.com,919872483618.0,Crescent Foods,Kochi,CRM Software,Qualified,Google Ads,80,2026-02-05,,yes,yes,yes,no,no,SMS,2025-10-15
+CUST0103,Priya Mehta,priya.mehta103@example.com,919827979808.0,Horizon Systems,Coimbatore,Digital Marketing,Customer,Google Ads,88,2026-07-09,2025-01-18,yes,yes,yes,no,no,WhatsApp,2026-05-09
+CUST0104,Kavya Iyer,kavya.iyer104@example.com,919817594929.0,Greenfield Education,Kochi,CRM Software,New Lead,Referral,77,2026-07-24,,yes,yes,no,no,no,SMS,2025-04-01
+CUST0105,Diya Reddy,diya.reddy105@example.com,919849045227.0,Jupiter Logistics,Pune,CRM Software,Interested,Instagram,25,2026-01-27,,yes,no,no,no,no,Email,2026-10-03
+CUST0106,Maya Rao,maya.rao106@example.com,919817278259.0,Jupiter Logistics,Hyderabad,Food Processing Equipment,Inactive,Website,48,2026-11-03,,no,no,yes,no,no,WhatsApp,2025-07-27
+CUST0107,Priya Singh,priya.singh107@example.com,919821899503.0,Evergreen Retail,Chennai,CRM Software,Customer,Instagram,56,2025-12-17,2026-04-03,no,yes,yes,no,no,SMS,2025-08-05
+CUST0108,Kavin Patel,kavin.patel108@example.com,919896006092.0,Bluewave Technologies,Mumbai,Cloud Services,No Response,Instagram,59,2025-07-17,,yes,yes,no,no,no,SMS,2026-10-25
+CUST0109,Rahul Reddy,rahul.reddy109@example.com,919893232757.0,Greenfield Education,Kochi,E-commerce Solutions,New Lead,LinkedIn,57,2025-01-18,,yes,yes,no,no,no,Email,2026-02-16
+CUST0110,Isha Patel,isha.patel110@example.com,919859967823.0,Evergreen Retail,Kochi,CRM Software,No Response,Email,27,2026-03-14,,yes,no,yes,no,no,Email,2026-08-04
+CUST0111,Rohan Pillai,rohan.pillai111@example.com,919819530766.0,Delta Manufacturing,Delhi,CRM Software,Inactive,Referral,76,2025-04-07,,yes,no,yes,no,no,Email,2026-06-01
+CUST0112,Arjun Patel,arjun.patel112@example.com,919847720288.0,Bluewave Technologies,Chennai,Digital Marketing,Interested,LinkedIn,15,2026-10-29,,yes,yes,no,no,no,SMS,2025-04-25
+CUST0113,Naveen Patel,naveen.patel113@example.com,919863643829.0,Bluewave Technologies,Kochi,Office Furniture,Customer,Email,30,2026-10-06,2026-05-25,no,yes,no,no,no,WhatsApp,2026-07-10
+CUST0114,Rohan Das,rohan.das114@example.com,919848887190.0,Horizon Systems,Kochi,CRM Software,Inactive,Referral,54,2026-03-14,,no,yes,yes,no,no,Email,2026-06-26
+CUST0115,Sara Menon,sara.menon115@example.com,919886228158.0,Jupiter Logistics,Pune,Industrial Packaging,Qualified,Google Ads,16,2026-04-03,,yes,no,yes,no,no,Email,2025-03-17
+CUST0116,Naveen Singh,naveen.singh116@example.com,919835913857.0,Evergreen Retail,Chennai,Digital Marketing,New Lead,Website,85,2025-06-22,,yes,no,no,no,no,SMS,2026-07-04
+CUST0117,Harish Patel,harish.patel117@example.com,919851670701.0,Jupiter Logistics,Delhi,E-commerce Solutions,Interested,Google Ads,34,2025-08-19,,yes,yes,no,no,no,WhatsApp,2026-01-02
+CUST0118,Nila Rao,nila.rao118@example.com,919878863244.0,FutureTech Solutions,Bengaluru,Digital Marketing,Qualified,LinkedIn,66,2026-10-06,,yes,yes,yes,no,no,WhatsApp,2026-08-22
+CUST0119,Kavya Patel,kavya.patel119@example.com,919877801817.0,Greenfield Education,Chennai,E-commerce Solutions,No Response,Google Ads,66,2025-07-20,,yes,yes,yes,no,no,WhatsApp,2025-10-12
+CUST0120,Rohan Nair,rohan.nair120@example.com,919820700485.0,Greenfield Education,Chennai,E-commerce Solutions,New Lead,Website,46,2026-10-02,,no,no,no,no,no,Email,2025-10-21
+CUST0121,Kavin Das,kavin.das121@example.com,919820235593.0,Jupiter Logistics,Kochi,E-commerce Solutions,Qualified,Google Ads,70,2026-10-27,,no,no,no,no,no,Email,2026-08-22
+CUST0122,Rohan Das,rohan.das122@example.com,919834666880.0,Evergreen Retail,Kochi,E-commerce Solutions,Interested,Google Ads,53,2026-01-02,,yes,yes,yes,no,no,Email,2025-06-21
+CUST0123,Tara Kumar,tara.kumar123@example.com,919834182278.0,Crescent Foods,Pune,Industrial Packaging,No Response,Referral,35,2026-11-18,,yes,yes,yes,no,no,WhatsApp,2026-05-30
+CUST0124,Rahul Kumar,rahul.kumar124@example.com,919885677072.0,Horizon Systems,Bengaluru,Digital Marketing,New Lead,Website,84,2026-10-24,,yes,yes,no,no,no,SMS,2025-03-14
+CUST0125,Priya Das,priya.das125@example.com,919889346918.0,Evergreen Retail,Delhi,E-commerce Solutions,No Response,Website,20,2025-11-25,,yes,no,no,no,no,Email,2026-02-15
+CUST0126,Harish Das,harish.das126@example.com,919842207497.0,Greenfield Education,Hyderabad,Digital Marketing,Interested,Google Ads,27,2025-05-13,,yes,no,yes,no,no,WhatsApp,2026-07-24
+CUST0127,Sara Nair,sara.nair127@example.com,919838685150.0,Evergreen Retail,Chennai,Office Furniture,Inactive,Email,41,2026-09-30,,no,yes,yes,no,no,WhatsApp,2025-04-10
+CUST0128,Naveen Singh,naveen.singh128@example.com,919892374021.0,Horizon Systems,Mumbai,E-commerce Solutions,No Response,Referral,93,2026-02-18,,no,yes,no,no,no,WhatsApp,2025-04-25
+CUST0129,Nila Nair,nila.nair129@example.com,919824027477.0,Indigo Exports,Delhi,E-commerce Solutions,Inactive,LinkedIn,39,2026-02-03,,yes,yes,no,no,no,Email,2025-04-16
+CUST0130,Isha Singh,isha.singh130@example.com,919851009213.0,Delta Manufacturing,Delhi,Industrial Packaging,Customer,LinkedIn,24,2026-01-08,2025-01-15,yes,no,yes,no,no,SMS,2026-05-05
+CUST0131,Kavya Menon,kavya.menon131@example.com,919814985586.0,Greenfield Education,Mumbai,E-commerce Solutions,Customer,Google Ads,31,2025-05-01,2026-07-28,yes,no,yes,no,no,Email,2025-02-06
+CUST0132,Sanjay Singh,sanjay.singh132@example.com,919848633369.0,Bluewave Technologies,Kochi,CRM Software,Qualified,Referral,65,2025-12-23,,yes,yes,no,no,no,WhatsApp,2026-04-15
+CUST0133,Aarav Menon,aarav.menon133@example.com,919882279117.0,Greenfield Education,Mumbai,CRM Software,Interested,Website,48,2026-07-26,,yes,yes,no,no,no,WhatsApp,2025-08-08
+CUST0134,Vikram Singh,vikram.singh134@example.com,919898598043.0,Greenfield Education,Bengaluru,Education Services,No Response,Email,57,2026-05-23,,no,yes,yes,no,no,SMS,2026-08-27
+CUST0135,Aditya Nair,aditya.nair135@example.com,919881338611.0,Horizon Systems,Chennai,CRM Software,No Response,Instagram,87,2026-01-06,,no,no,yes,no,no,SMS,2025-01-30
+CUST0136,Priya Kumar,priya.kumar136@example.com,919854377517.0,Bluewave Technologies,Delhi,CRM Software,No Response,Email,30,2026-09-06,,yes,no,no,no,no,SMS,2025-06-13
+CUST0137,Ananya Mehta,ananya.mehta137@example.com,919830526284.0,Evergreen Retail,Chennai,Industrial Packaging,Interested,LinkedIn,36,2026-03-20,,yes,yes,no,no,no,Email,2026-01-30
+CUST0138,Priya Nair,priya.nair138@example.com,919895395677.0,Greenfield Education,Mumbai,Cloud Services,Qualified,Referral,50,2025-07-14,,yes,yes,yes,no,no,WhatsApp,2025-02-03
+CUST0139,Naveen Pillai,naveen.pillai139@example.com,919810636831.0,Crescent Foods,Mumbai,CRM Software,Interested,Referral,46,2026-10-01,,yes,yes,yes,no,no,WhatsApp,2025-12-28
+CUST0140,Tara Pillai,tara.pillai140@example.com,919890419284.0,Horizon Systems,Mumbai,Cloud Services,Interested,Website,23,2025-03-06,,yes,no,no,no,no,SMS,2026-07-30
+CUST0141,Rohan Mehta,rohan.mehta141@example.com,919819606782.0,Apex Industries,Kochi,Office Furniture,Qualified,Email,19,2025-10-06,,no,no,no,no,no,SMS,2026-10-01
+CUST0142,Meera Iyer,meera.iyer142@example.com,919872044503.0,FutureTech Solutions,Pune,Food Processing Equipment,Customer,Email,23,2026-08-01,2026-08-06,no,yes,yes,no,no,WhatsApp,2026-07-07
+CUST0143,Harish Patel,harish.patel143@example.com,919891238782.0,Greenfield Education,Kochi,CRM Software,Interested,Instagram,35,2026-11-07,,yes,yes,yes,no,no,WhatsApp,2025-08-10
+CUST0144,Naveen Nair,naveen.nair144@example.com,919882182328.0,Evergreen Retail,Pune,Industrial Packaging,Inactive,Email,64,2026-06-22,,yes,yes,no,no,no,WhatsApp,2026-03-10
+CUST0145,Rohan Sharma,rohan.sharma145@example.com,919852329340.0,Apex Industries,Kochi,Office Furniture,Inactive,Instagram,67,2026-06-22,,yes,no,no,no,no,SMS,2026-05-25
+CUST0146,Nila Kumar,nila.kumar146@example.com,919822109698.0,Delta Manufacturing,Pune,Digital Marketing,No Response,Email,85,2026-01-05,,yes,no,yes,no,no,Email,2025-08-11
+CUST0147,Diya Patel,diya.patel147@example.com,919856280057.0,Apex Industries,Coimbatore,Digital Marketing,Customer,Google Ads,97,2026-08-15,2026-07-30,yes,yes,yes,no,no,WhatsApp,2025-11-16
+CUST0148,Vikram Menon,vikram.menon148@example.com,919880572405.0,Crescent Foods,Hyderabad,Digital Marketing,Customer,Referral,47,2026-04-19,2026-03-18,no,yes,no,no,no,WhatsApp,2025-06-22
+CUST0149,Sanjay Das,sanjay.das149@example.com,919833981698.0,Crescent Foods,Pune,E-commerce Solutions,Qualified,LinkedIn,20,2025-04-07,,no,yes,no,no,no,SMS,2025-10-27
+CUST0150,Vikram Iyer,vikram.iyer150@example.com,919853008954.0,Bluewave Technologies,Mumbai,Cloud Services,Customer,Email,29,2025-10-15,2026-02-21,yes,no,yes,no,no,SMS,2025-06-10
+CUST0151,Aditya Das,aditya.das151@example.com,919840441320.0,Bluewave Technologies,Delhi,Industrial Packaging,Qualified,LinkedIn,46,2025-12-15,,yes,no,yes,no,no,SMS,2025-09-10
+CUST0152,Ananya Mehta,ananya.mehta152@example.com,919876325014.0,Evergreen Retail,Delhi,Education Services,Qualified,Google Ads,42,2025-10-27,,yes,yes,no,no,no,SMS,2025-09-19
+CUST0153,Isha Mehta,isha.mehta153@example.com,919826462421.0,Jupiter Logistics,Coimbatore,Cloud Services,New Lead,Email,73,2025-06-12,,yes,yes,no,no,no,Email,2025-07-24
+CUST0154,Harish Menon,harish.menon154@example.com,919881347675.0,Greenfield Education,Bengaluru,Digital Marketing,Qualified,Google Ads,95,2026-04-08,,yes,yes,yes,no,no,Email,2026-09-25
+CUST0155,Priya Mehta,priya.mehta155@example.com,919886877156.0,Bluewave Technologies,Hyderabad,Digital Marketing,New Lead,Website,55,2026-06-16,,no,no,yes,no,no,WhatsApp,2025-08-15
+CUST0156,Nila Pillai,nila.pillai156@example.com,919851444734.0,Indigo Exports,Delhi,Digital Marketing,No Response,Website,60,2026-10-25,,no,no,no,no,no,SMS,2026-08-09
+CUST0157,Ananya Mehta,ananya.mehta157@example.com,919854032766.0,Greenfield Education,Pune,Industrial Packaging,Inactive,Email,70,2025-05-20,,yes,yes,no,no,no,WhatsApp,2026-07-10
+CUST0158,Kavin Mehta,kavin.mehta158@example.com,919859773415.0,Delta Manufacturing,Coimbatore,CRM Software,Customer,Email,60,2026-06-13,2026-03-13,yes,yes,yes,no,no,WhatsApp,2025-02-20
+CUST0159,Maya Pillai,maya.pillai159@example.com,919835934004.0,Apex Industries,Delhi,Office Furniture,Qualified,Instagram,30,2026-05-23,,yes,yes,yes,no,no,Email,2025-01-25
+CUST0160,Harish Iyer,harish.iyer160@example.com,919828216413.0,Delta Manufacturing,Chennai,Industrial Packaging,No Response,LinkedIn,65,2026-04-25,,yes,no,no,no,no,Email,2025-12-14
+CUST0161,Arjun Singh,arjun.singh161@example.com,919887464715.0,Bluewave Technologies,Hyderabad,Cloud Services,Interested,Instagram,93,2025-04-02,,yes,no,no,no,no,WhatsApp,2026-10-20
+CUST0162,Arjun Singh,arjun.singh162@example.com,919867259723.0,Evergreen Retail,Mumbai,Digital Marketing,New Lead,Referral,23,2026-03-06,,no,yes,yes,no,no,WhatsApp,2026-05-16
+CUST0163,Meera Iyer,meera.iyer163@example.com,919862271201.0,Apex Industries,Mumbai,Industrial Packaging,No Response,LinkedIn,22,2025-12-28,,no,yes,yes,no,no,Email,2026-10-08
+CUST0164,Naveen Nair,naveen.nair164@example.com,919875107485.0,Crescent Foods,Pune,Industrial Packaging,New Lead,Instagram,26,2026-10-25,,yes,yes,no,no,no,SMS,2026-10-24
+CUST0165,Sara Das,sara.das165@example.com,919825245597.0,Bluewave Technologies,Kochi,E-commerce Solutions,New Lead,LinkedIn,83,2025-10-08,,yes,no,no,no,no,SMS,2026-02-14
+CUST0166,Naveen Iyer,naveen.iyer166@example.com,919850066767.0,Indigo Exports,Hyderabad,Industrial Packaging,Customer,Email,81,2026-11-19,2026-07-03,yes,no,yes,no,no,SMS,2026-10-05
+CUST0167,Sanjay Patel,sanjay.patel167@example.com,919895142434.0,Apex Industries,Chennai,E-commerce Solutions,Customer,Website,22,2025-06-24,2026-05-14,yes,yes,yes,no,no,WhatsApp,2026-02-12
+CUST0168,Ananya Mehta,ananya.mehta168@example.com,919814513155.0,Horizon Systems,Bengaluru,CRM Software,No Response,LinkedIn,23,2025-12-26,,yes,yes,no,no,no,SMS,2026-03-02
+CUST0169,Arjun Iyer,arjun.iyer169@example.com,919825094740.0,Evergreen Retail,Coimbatore,Food Processing Equipment,Interested,Referral,29,2025-03-31,,no,yes,no,no,no,SMS,2026-01-25
+CUST0170,Priya Mehta,priya.mehta170@example.com,919810706827.0,Jupiter Logistics,Delhi,CRM Software,Inactive,Email,63,2025-11-25,,no,no,yes,no,no,Email,2025-11-18
+CUST0171,Maya Menon,maya.menon171@example.com,919871134862.0,Greenfield Education,Kochi,Cloud Services,Interested,Website,59,2026-05-18,,yes,no,yes,no,no,WhatsApp,2026-06-12
+CUST0172,Harish Rao,harish.rao172@example.com,919892810596.0,Bluewave Technologies,Coimbatore,Food Processing Equipment,Customer,LinkedIn,82,2025-12-24,2025-12-06,yes,yes,no,no,no,SMS,2025-06-12
+CUST0173,Rohan Nair,rohan.nair173@example.com,919863963409.0,Horizon Systems,Bengaluru,CRM Software,Interested,Google Ads,26,2026-10-05,,yes,yes,no,no,no,Email,2026-08-07
+CUST0174,Sara Iyer,sara.iyer174@example.com,919820776022.0,FutureTech Solutions,Mumbai,Industrial Packaging,No Response,Referral,81,2025-03-22,,yes,yes,yes,no,no,SMS,2026-05-13
+CUST0175,Maya Nair,maya.nair175@example.com,919817893810.0,Bluewave Technologies,Delhi,Education Services,No Response,Email,56,2026-03-30,,yes,no,yes,no,no,WhatsApp,2026-05-18
+CUST0176,Diya Patel,diya.patel176@example.com,919847674746.0,Evergreen Retail,Coimbatore,CRM Software,Inactive,Referral,93,2026-06-19,,no,no,no,no,no,SMS,2025-05-24
+CUST0177,Kavin Reddy,kavin.reddy177@example.com,919870410826.0,Horizon Systems,Hyderabad,CRM Software,No Response,LinkedIn,77,2025-08-19,,no,yes,no,no,no,SMS,2026-05-25
+CUST0178,Nila Iyer,nila.iyer178@example.com,919890852988.0,Jupiter Logistics,Hyderabad,Food Processing Equipment,Qualified,Referral,84,2026-06-11,,yes,yes,yes,no,no,SMS,2026-03-14
+CUST0179,Tara Pillai,tara.pillai179@example.com,919834348144.0,Indigo Exports,Chennai,Office Furniture,No Response,Google Ads,82,2025-09-09,,yes,yes,yes,no,no,Email,2026-01-03
+CUST0180,Rohan Menon,rohan.menon180@example.com,919838299597.0,FutureTech Solutions,Coimbatore,Industrial Packaging,Qualified,Instagram,41,2025-04-19,,yes,no,no,no,no,Email,2026-10-26
+CUST0181,Naveen Pillai,naveen.pillai181@example.com,919823300503.0,Bluewave Technologies,Mumbai,Industrial Packaging,Customer,Google Ads,22,2026-10-08,2026-01-18,yes,no,no,no,no,SMS,2025-10-30
+CUST0182,Sanjay Kumar,sanjay.kumar182@example.com,919876374220.0,Greenfield Education,Kochi,Education Services,Customer,Instagram,47,2025-03-30,2026-05-19,yes,yes,yes,no,no,WhatsApp,2025-05-02
+CUST0183,Priya Menon,priya.menon183@example.com,919859769375.0,Jupiter Logistics,Bengaluru,Industrial Packaging,Qualified,Instagram,95,2026-10-08,,no,yes,yes,no,no,Email,2025-09-06
+CUST0184,Tara Sharma,tara.sharma184@example.com,919880227133.0,Bluewave Technologies,Pune,E-commerce Solutions,No Response,Email,67,2025-11-27,,no,yes,no,no,no,WhatsApp,2025-04-07
+CUST0185,Kavya Singh,kavya.singh185@example.com,919843872352.0,Greenfield Education,Pune,Cloud Services,Customer,Referral,70,2026-11-12,2025-01-04,yes,no,no,no,no,Email,2026-05-11
+CUST0186,Nila Rao,nila.rao186@example.com,919886170317.0,Evergreen Retail,Kochi,Office Furniture,New Lead,Google Ads,95,2025-10-20,,yes,no,yes,no,no,Email,2025-03-23
+CUST0187,Aditya Singh,aditya.singh187@example.com,919834387046.0,Apex Industries,Hyderabad,Office Furniture,New Lead,Instagram,87,2026-08-29,,yes,yes,yes,no,no,Email,2026-03-16
+CUST0188,Rohan Patel,rohan.patel188@example.com,919821046644.0,Bluewave Technologies,Chennai,E-commerce Solutions,Qualified,Email,25,2025-11-26,,yes,yes,no,no,no,WhatsApp,2026-02-10
+CUST0189,Meera Reddy,meera.reddy189@example.com,919812914076.0,Indigo Exports,Hyderabad,Education Services,Customer,Google Ads,73,2026-01-11,2025-01-09,yes,yes,no,no,no,WhatsApp,2025-03-08
+CUST0190,Diya Rao,diya.rao190@example.com,919850888616.0,Horizon Systems,Bengaluru,Education Services,New Lead,Referral,76,2026-07-24,,no,no,yes,no,no,WhatsApp,2025-10-25
+CUST0191,Naveen Rao,naveen.rao191@example.com,919836582311.0,Greenfield Education,Pune,CRM Software,No Response,Website,97,2025-11-13,,no,no,yes,no,no,Email,2025-08-06
+CUST0192,Vikram Reddy,vikram.reddy192@example.com,919849808270.0,Horizon Systems,Coimbatore,CRM Software,Inactive,Website,16,2025-07-28,,yes,yes,no,no,no,Email,2025-12-22
+CUST0193,Isha Rao,isha.rao193@example.com,919892659769.0,Greenfield Education,Bengaluru,Food Processing Equipment,Inactive,LinkedIn,77,2026-06-24,,yes,yes,no,no,no,SMS,2026-01-11
+CUST0194,Vikram Kumar,vikram.kumar194@example.com,919819952956.0,Crescent Foods,Bengaluru,CRM Software,Qualified,Referral,48,2026-11-19,,yes,yes,yes,no,no,SMS,2025-01-31
+CUST0195,Kavin Nair,kavin.nair195@example.com,919889128001.0,Crescent Foods,Hyderabad,CRM Software,Qualified,Instagram,73,2025-07-15,,yes,no,yes,no,no,WhatsApp,2026-06-21
+CUST0196,Kavin Reddy,kavin.reddy196@example.com,919885320691.0,Crescent Foods,Bengaluru,Digital Marketing,Inactive,Email,18,2025-03-15,,yes,no,no,no,no,WhatsApp,2026-04-05
+CUST0197,Harish Singh,harish.singh197@example.com,919899919424.0,Horizon Systems,Coimbatore,Education Services,Inactive,Instagram,17,2026-04-05,,no,yes,no,no,no,WhatsApp,2025-04-05
+CUST0198,Rahul Mehta,rahul.mehta198@example.com,919868511250.0,Evergreen Retail,Pune,Industrial Packaging,Customer,LinkedIn,67,2025-03-04,2026-04-15,no,yes,yes,no,no,SMS,2026-09-11
+CUST0199,Rahul Patel,rahul.patel199@example.com,919887709928.0,Horizon Systems,Chennai,Industrial Packaging,Customer,LinkedIn,17,2025-06-19,2025-06-16,yes,yes,yes,no,no,WhatsApp,2025-11-09
+CUST0200,Rahul Pillai,rahul.pillai200@example.com,919822871968.0,Jupiter Logistics,Delhi,E-commerce Solutions,New Lead,Referral,87,2026-06-20,,yes,no,no,yes,no,SMS,2026-07-12
+CUST0201,Diya Mehta,diya.mehta201@example.com,919827838380.0,Delta Manufacturing,Coimbatore,E-commerce Solutions,Inactive,Referral,16,2026-09-21,,yes,no,no,no,no,Email,2025-07-19
+CUST0202,Diya Mehta,diya.invalid201,919869064212.0,FutureTech Solutions,Bengaluru,Digital Marketing,New Lead,Google Ads,92,2025-01-25,,yes,yes,yes,no,no,Email,2025-01-04
+CUST0203,Harish Mehta,harish.mehta203@example.com,919810488685.0,Indigo Exports,Mumbai,Education Services,Inactive,LinkedIn,28,2025-02-05,,yes,yes,yes,no,no,WhatsApp,2026-07-20
+CUST0204,Aditya Rao,aditya.rao204@example.com,919864533265.0,Jupiter Logistics,Chennai,Education Services,Qualified,Google Ads,98,2026-07-08,,no,yes,no,no,no,WhatsApp,2026-10-27
+CUST0205,Ananya Das,ananya.das205@example.com,919831469753.0,Greenfield Education,Pune,Office Furniture,No Response,Email,39,2026-08-10,,no,no,no,no,no,SMS,2025-06-18
+CUST0206,Tara Reddy,tara.reddy206@example.com,919815150874.0,Bluewave Technologies,Mumbai,Education Services,Qualified,LinkedIn,71,2026-07-07,,yes,no,yes,no,no,SMS,2026-10-31
+CUST0207,Aditya Reddy,aditya.reddy207@example.com,919893501587.0,Bluewave Technologies,Pune,Food Processing Equipment,Inactive,Email,25,2026-06-17,,yes,yes,yes,no,no,WhatsApp,2026-08-07
+CUST0208,Arjun Pillai,arjun.pillai208@example.com,919872830869.0,Indigo Exports,Bengaluru,Food Processing Equipment,No Response,Referral,84,2026-08-02,,yes,yes,no,no,no,WhatsApp,2025-11-05
+CUST0209,Aarav Nair,aarav.nair209@example.com,919813613616.0,Crescent Foods,Hyderabad,Education Services,Qualified,Website,53,2025-05-20,,yes,yes,no,no,no,Email,2025-03-20
+CUST0210,Isha Reddy,isha.reddy210@example.com,919872763657.0,Bluewave Technologies,Pune,CRM Software,Interested,Referral,57,2026-01-08,,yes,no,yes,no,no,SMS,2026-05-30
+CUST0211,Sanjay Sharma,sanjay.sharma211@example.com,919859344098.0,FutureTech Solutions,Mumbai,Food Processing Equipment,No Response,Instagram,68,2025-03-01,,no,no,yes,no,no,Email,2026-08-11
+CUST0212,Meera Menon,meera.menon212@example.com,919850390268.0,Crescent Foods,Kochi,Industrial Packaging,Inactive,Website,28,2026-07-16,,no,yes,no,no,no,WhatsApp,2026-05-22
+CUST0213,Isha Mehta,isha.mehta213@example.com,919814772334.0,Evergreen Retail,Kochi,Cloud Services,Inactive,Referral,31,2025-01-11,,yes,yes,no,no,no,Email,2025-07-06
+CUST0214,Priya Mehta,priya.mehta214@example.com,919818998233.0,FutureTech Solutions,Kochi,E-commerce Solutions,Interested,LinkedIn,75,2025-12-27,,yes,yes,yes,no,no,WhatsApp,2026-11-08
+CUST0215,Sanjay Das,sanjay.das215@example.com,919877448165.0,Crescent Foods,Hyderabad,Digital Marketing,Customer,LinkedIn,66,2025-12-18,2025-02-07,yes,no,yes,no,no,Email,2025-02-18
+CUST0216,Kavya Nair,kavya.nair216@example.com,919865467806.0,Bluewave Technologies,Bengaluru,Office Furniture,Inactive,Google Ads,15,2025-01-30,,yes,no,no,no,no,Email,2025-06-01
+CUST0217,Rohan Mehta,rohan.mehta217@example.com,919889573113.0,Crescent Foods,Delhi,CRM Software,Inactive,Instagram,54,2026-05-05,,yes,yes,no,no,no,WhatsApp,2025-10-11
+CUST0218,Nila Sharma,nila.sharma218@example.com,919825581505.0,Apex Industries,Delhi,Education Services,Customer,Instagram,46,2025-03-05,2026-06-16,no,yes,yes,no,no,WhatsApp,2025-05-07
+CUST0219,Rahul Nair,rahul.nair219@example.com,919843873914.0,Apex Industries,Coimbatore,CRM Software,Interested,Email,98,2026-02-13,,no,yes,yes,no,no,SMS,2025-11-13
+CUST0220,Vikram Reddy,vikram.reddy220@example.com,919858871148.0,Apex Industries,Pune,E-commerce Solutions,Interested,Email,81,2025-06-25,,yes,no,no,no,no,Email,2026-03-16
+CUST0221,Kavya Mehta,kavya.mehta221@example.com,919888542235.0,Apex Industries,Bengaluru,Industrial Packaging,Inactive,LinkedIn,63,2025-11-05,,yes,no,no,no,no,Email,2025-04-11
+CUST0222,Arjun Das,arjun.das222@example.com,919832346056.0,Jupiter Logistics,Delhi,CRM Software,No Response,LinkedIn,95,2026-01-09,,yes,yes,yes,no,no,Email,2025-07-27
+CUST0223,Priya Iyer,priya.iyer223@example.com,919847653149.0,Delta Manufacturing,Delhi,E-commerce Solutions,New Lead,Google Ads,64,2026-01-06,,yes,yes,yes,no,no,Email,2026-04-28
+CUST0224,Kavya Singh,kavya.singh224@example.com,919833174337.0,Apex Industries,Hyderabad,Digital Marketing,Inactive,LinkedIn,70,2025-11-02,,yes,yes,no,no,no,WhatsApp,2026-10-12
+CUST0225,Aarav Singh,aarav.singh225@example.com,919824213050.0,Delta Manufacturing,Delhi,Digital Marketing,Qualified,Email,27,2025-11-15,,no,no,no,no,no,SMS,2025-12-17
+CUST0226,Rahul Das,rahul.das226@example.com,919872178767.0,Bluewave Technologies,Chennai,Food Processing Equipment,Qualified,Website,49,2026-09-23,,no,no,yes,no,no,Email,2025-11-24
+CUST0227,Aditya Nair,aditya.nair227@example.com,919821640276.0,Apex Industries,Coimbatore,CRM Software,Qualified,LinkedIn,25,2026-11-03,,yes,yes,yes,no,no,Email,2025-04-03
+CUST0228,Ananya Singh,ananya.singh228@example.com,919895306605.0,FutureTech Solutions,Mumbai,Industrial Packaging,No Response,LinkedIn,38,2025-03-06,,yes,yes,no,no,no,SMS,2025-07-30
+CUST0229,Vikram Pillai,vikram.pillai229@example.com,919865322822.0,Horizon Systems,Kochi,Digital Marketing,Interested,Instagram,51,2026-06-27,,yes,yes,no,no,no,Email,2026-02-26
+CUST0230,Harish Sharma,harish.sharma230@example.com,919846070555.0,Delta Manufacturing,Chennai,Cloud Services,Qualified,Google Ads,68,2026-11-02,,yes,no,yes,no,no,WhatsApp,2025-10-12
+CUST0231,Priya Das,priya.das231@example.com,919823809932.0,Indigo Exports,Kochi,Office Furniture,Customer,Google Ads,49,2026-08-03,2025-05-31,yes,no,yes,no,yes,SMS,2026-10-17
+CUST0232,Kavin Patel,kavin.patel232@example.com,919862947561.0,Apex Industries,Coimbatore,Office Furniture,Qualified,Google Ads,66,2025-08-07,,no,yes,no,no,no,WhatsApp,2026-09-28
+CUST0233,Sara Rao,sara.rao233@example.com,919813245385.0,Horizon Systems,Delhi,Education Services,No Response,Instagram,40,2025-10-16,,no,yes,no,no,no,WhatsApp,2025-11-26
+CUST0234,Kavya Nair,kavya.nair234@example.com,919852671940.0,Evergreen Retail,Bengaluru,Food Processing Equipment,Inactive,Google Ads,27,2025-06-05,,yes,yes,yes,no,no,WhatsApp,2025-03-07
+CUST0235,Tara Reddy,tara.reddy235@example.com,919861521213.0,Evergreen Retail,Coimbatore,CRM Software,Inactive,Google Ads,44,2026-01-26,,yes,no,yes,no,no,WhatsApp,2026-02-11
+CUST0236,Priya Patel,priya.patel236@example.com,919873180195.0,Jupiter Logistics,Delhi,Digital Marketing,Customer,Email,61,2026-03-24,2026-02-10,yes,no,no,no,no,WhatsApp,2026-03-27
+CUST0237,Nila Mehta,nila.mehta237@example.com,919865497952.0,FutureTech Solutions,Delhi,Office Furniture,New Lead,Email,41,2025-06-19,,yes,yes,no,no,no,Email,2026-06-28
+CUST0238,Rahul Pillai,rahul.pillai238@example.com,919840843176.0,Greenfield Education,Coimbatore,Digital Marketing,No Response,Google Ads,61,2025-05-16,,yes,yes,yes,no,no,Email,2025-10-25
+CUST0239,Tara Pillai,tara.pillai239@example.com,919857669731.0,Apex Industries,Mumbai,CRM Software,Customer,Instagram,68,2025-12-30,2025-09-06,no,yes,yes,no,no,SMS,2026-10-26
+CUST0240,Nila Nair,nila.nair240@example.com,919856146531.0,Jupiter Logistics,Chennai,Digital Marketing,Customer,Email,83,2026-05-24,2026-01-21,no,no,no,no,no,WhatsApp,2026-09-04
+CUST0241,Nila Nair,nila.nair241@example.com,919821544112.0,Bluewave Technologies,Mumbai,Education Services,Customer,Website,93,2026-08-10,2025-12-14,yes,no,no,no,no,WhatsApp,2026-05-22
+CUST0242,Rohan Kumar,rohan.kumar242@example.com,919856824759.0,Apex Industries,Mumbai,E-commerce Solutions,New Lead,Referral,37,2026-07-06,,yes,yes,yes,no,no,WhatsApp,2025-06-19
+CUST0243,Maya Iyer,maya.iyer243@example.com,919838300561.0,Evergreen Retail,Kochi,Cloud Services,Qualified,Referral,59,2026-08-01,,yes,yes,yes,no,no,WhatsApp,2025-09-22
+CUST0244,Kavya Kumar,kavya.kumar244@example.com,919854472747.0,Crescent Foods,Bengaluru,E-commerce Solutions,New Lead,Instagram,18,2025-03-21,,yes,yes,no,no,no,SMS,2025-02-08
+CUST0245,Harish Iyer,harish.iyer245@example.com,919816485323.0,FutureTech Solutions,Coimbatore,CRM Software,No Response,Referral,88,2026-08-04,,yes,no,no,no,no,SMS,2026-07-22
+CUST0246,Priya Patel,priya.patel246@example.com,919815001112.0,Crescent Foods,Coimbatore,Cloud Services,Interested,Google Ads,21,2025-07-13,,no,no,yes,no,no,Email,2026-01-26
+CUST0247,Arjun Kumar,arjun.kumar247@example.com,919840071703.0,Apex Industries,Coimbatore,Education Services,Customer,Website,56,2025-04-30,2026-05-20,no,yes,yes,no,no,SMS,2025-08-05
+CUST0248,Arjun Singh,arjun.singh248@example.com,919815988673.0,Bluewave Technologies,Pune,Food Processing Equipment,New Lead,Email,78,2026-09-15,,yes,yes,no,no,no,SMS,2025-01-11
+CUST0249,Kavya Das,kavya.das249@example.com,919849300573.0,Greenfield Education,Bengaluru,Digital Marketing,Customer,LinkedIn,85,2026-05-03,2026-08-15,yes,yes,no,no,no,SMS,2025-10-14
+CUST0250,Rahul Mehta,rahul.mehta250@example.com,919843503541.0,Indigo Exports,Coimbatore,Digital Marketing,Customer,Referral,75,2025-04-16,2025-06-15,yes,no,yes,no,no,SMS,2026-02-19
+CUST0251,Naveen Reddy,naveen.reddy251@example.com,919870160914.0,Greenfield Education,Chennai,CRM Software,Interested,Referral,25,2025-12-17,,yes,no,yes,no,no,Email,2025-09-09
+CUST0252,Priya Reddy,priya.reddy252@example.com,919855157011.0,FutureTech Solutions,Hyderabad,Education Services,Interested,Referral,96,2025-02-22,,yes,yes,no,no,no,WhatsApp,2026-11-18
+CUST0253,Rahul Patel,rahul.patel253@example.com,919850462082.0,Indigo Exports,Pune,Digital Marketing,Interested,Email,80,2025-10-20,,no,yes,no,no,no,WhatsApp,2025-08-03
+CUST0254,Tara Das,tara.das254@example.com,919879353975.0,Indigo Exports,Mumbai,Digital Marketing,New Lead,Instagram,73,2025-04-10,,no,yes,yes,no,no,SMS,2026-05-02
+CUST0255,Tara Menon,tara.menon255@example.com,919877776963.0,FutureTech Solutions,Chennai,Industrial Packaging,Inactive,Google Ads,47,2026-10-01,,yes,no,yes,no,no,Email,2026-03-19
+CUST0256,Naveen Patel,naveen.patel256@example.com,919840026552.0,Delta Manufacturing,Delhi,Industrial Packaging,No Response,Website,15,2026-04-11,,yes,no,no,no,no,SMS,2025-05-25
+CUST0257,Maya Patel,maya.patel257@example.com,919878087384.0,Evergreen Retail,Kochi,Cloud Services,No Response,Email,59,2025-11-19,,yes,yes,no,no,no,WhatsApp,2025-04-23
+CUST0258,Priya Mehta,priya.mehta258@example.com,919874035474.0,Apex Industries,Mumbai,E-commerce Solutions,New Lead,Website,29,2025-10-16,,yes,yes,yes,no,no,WhatsApp,2026-08-01
+CUST0259,Harish Kumar,harish.kumar259@example.com,919892832925.0,Jupiter Logistics,Mumbai,Education Services,Qualified,Email,99,2026-10-24,,yes,yes,yes,no,no,WhatsApp,2026-01-19
+CUST0260,Nila Rao,nila.rao260@example.com,919828043248.0,FutureTech Solutions,Bengaluru,Education Services,Interested,Instagram,86,2026-07-08,,no,no,no,no,no,WhatsApp,2026-11-15
+CUST0261,Ananya Patel,ananya.patel261@example.com,919868585309.0,Delta Manufacturing,Mumbai,CRM Software,Customer,Google Ads,27,2025-12-14,2025-11-06,no,no,no,no,no,WhatsApp,2026-08-05
+CUST0262,Aditya Singh,aditya.singh262@example.com,919845331544.0,Delta Manufacturing,Mumbai,Education Services,Customer,Referral,42,2025-02-25,2026-07-31,yes,yes,yes,no,no,SMS,2026-06-06
+CUST0263,Vikram Kumar,vikram.kumar263@example.com,919813710493.0,Horizon Systems,Kochi,E-commerce Solutions,Interested,LinkedIn,51,2025-11-28,,yes,yes,yes,no,no,WhatsApp,2025-11-20
+CUST0264,Aarav Iyer,aarav.iyer264@example.com,919892703809.0,Indigo Exports,Kochi,Cloud Services,Customer,Instagram,27,2025-07-31,2025-05-05,yes,yes,no,no,no,SMS,2025-06-18
+CUST0265,Nila Sharma,nila.sharma265@example.com,919891639325.0,Evergreen Retail,Kochi,E-commerce Solutions,New Lead,LinkedIn,94,2025-01-31,,yes,no,no,no,no,SMS,2026-03-13
+CUST0266,Aarav Iyer,aarav.iyer266@example.com,919830956705.0,Crescent Foods,Pune,Education Services,Customer,Website,31,2025-07-21,2025-05-15,yes,no,yes,no,no,WhatsApp,2025-12-05
+CUST0267,Diya Rao,diya.rao267@example.com,919899604955.0,Jupiter Logistics,Hyderabad,Education Services,New Lead,Referral,64,2026-05-15,,no,yes,yes,no,no,WhatsApp,2025-12-07
+CUST0268,Rahul Rao,rahul.rao268@example.com,919811251654.0,Horizon Systems,Pune,CRM Software,Inactive,Instagram,22,2025-07-05,,no,yes,no,no,no,Email,2025-06-18
+CUST0269,Aditya Nair,aditya.nair269@example.com,919885652151.0,Indigo Exports,Coimbatore,Digital Marketing,Qualified,Instagram,86,2026-08-13,,yes,yes,no,no,no,SMS,2026-03-16
+CUST0270,Sanjay Rao,sanjay.rao270@example.com,919860055583.0,Apex Industries,Chennai,Industrial Packaging,Inactive,Instagram,70,2025-10-08,,yes,no,yes,no,no,SMS,2026-04-08
+CUST0271,Vikram Mehta,vikram.mehta271@example.com,919881499846.0,Horizon Systems,Mumbai,Digital Marketing,Inactive,LinkedIn,79,2026-02-28,,yes,no,yes,no,no,SMS,2025-02-10
+CUST0272,Vikram Reddy,vikram.reddy272@example.com,919875245448.0,Jupiter Logistics,Pune,Education Services,Customer,Referral,46,2026-05-29,2026-01-08,yes,yes,no,no,no,SMS,2026-09-01
+CUST0273,Maya Mehta,maya.mehta273@example.com,919840461083.0,Jupiter Logistics,Pune,E-commerce Solutions,No Response,Google Ads,94,2026-08-06,,yes,yes,no,no,no,WhatsApp,2025-08-17
+CUST0274,Vikram Pillai,vikram.pillai274@example.com,919853431525.0,Greenfield Education,Pune,Industrial Packaging,New Lead,Referral,60,2026-06-15,,no,yes,yes,no,no,WhatsApp,2026-04-21
+CUST0275,Rohan Pillai,rohan.pillai275@example.com,919886681395.0,Jupiter Logistics,Hyderabad,Industrial Packaging,Inactive,Referral,46,2025-12-15,,no,no,yes,no,no,WhatsApp,2025-10-25
+CUST0276,Meera Das,meera.das276@example.com,919891859701.0,Jupiter Logistics,Delhi,Digital Marketing,No Response,Email,40,2026-02-10,,yes,no,no,no,no,Email,2025-03-24
+CUST0277,Diya Singh,diya.singh277@example.com,919886524686.0,Bluewave Technologies,Hyderabad,Industrial Packaging,No Response,Website,47,2025-08-24,,yes,yes,no,no,no,WhatsApp,2026-02-07
+CUST0278,Sara Reddy,sara.reddy278@example.com,919854893525.0,Delta Manufacturing,Delhi,E-commerce Solutions,Customer,Email,87,2026-01-02,2025-12-23,yes,yes,yes,no,no,SMS,2025-03-14
+CUST0279,Diya Menon,diya.menon279@example.com,919811974433.0,Indigo Exports,Hyderabad,Education Services,Interested,Email,48,2026-11-20,,yes,yes,yes,no,no,WhatsApp,2026-09-25
+CUST0280,Sanjay Rao,sanjay.rao280@example.com,919866608172.0,Crescent Foods,Kochi,Education Services,Qualified,Referral,68,2025-09-28,,yes,no,no,no,no,WhatsApp,2025-05-03
+CUST0281,Rohan Singh,rohan.singh281@example.com,919810769205.0,Delta Manufacturing,Hyderabad,Office Furniture,Customer,Referral,43,2025-08-07,2025-05-13,no,no,no,no,no,WhatsApp,2025-06-28
+CUST0282,Isha Patel,isha.patel282@example.com,919812234081.0,Delta Manufacturing,Kochi,Education Services,Qualified,Website,66,2026-10-02,,no,yes,yes,no,no,WhatsApp,2026-04-22
+CUST0283,Maya Menon,maya.menon283@example.com,919850338659.0,Evergreen Retail,Bengaluru,Food Processing Equipment,Qualified,Website,50,2025-08-01,,yes,yes,yes,no,no,WhatsApp,2025-04-09
+CUST0284,Arjun Patel,arjun.patel284@example.com,919863862946.0,Evergreen Retail,Bengaluru,Education Services,New Lead,Website,63,2025-01-06,,yes,yes,no,no,no,SMS,2025-10-14
+CUST0285,Rohan Menon,rohan.menon285@example.com,919835021989.0,Delta Manufacturing,Hyderabad,Office Furniture,Customer,Referral,29,2026-05-01,2025-12-29,yes,no,no,no,no,SMS,2026-03-14
+CUST0286,Rohan Reddy,rohan.reddy286@example.com,919874213346.0,Jupiter Logistics,Hyderabad,Cloud Services,New Lead,Google Ads,98,2026-07-08,,yes,no,yes,no,no,SMS,2026-03-05
+CUST0287,Sanjay Kumar,sanjay.kumar287@example.com,919889111939.0,Delta Manufacturing,Chennai,CRM Software,No Response,Website,55,2026-11-11,,yes,yes,yes,no,no,WhatsApp,2026-06-10
+CUST0288,Kavya Iyer,kavya.iyer288@example.com,919868579500.0,Crescent Foods,Chennai,Digital Marketing,No Response,Website,91,2025-12-22,,no,yes,no,no,no,SMS,2026-05-13
+CUST0289,Kavya Mehta,kavya.mehta289@example.com,919835625779.0,Delta Manufacturing,Pune,Education Services,No Response,LinkedIn,96,2026-03-07,,no,yes,no,no,no,SMS,2026-06-24
+CUST0290,Diya Iyer,diya.iyer290@example.com,919851466389.0,Jupiter Logistics,Hyderabad,Industrial Packaging,No Response,Instagram,88,2025-02-21,,yes,no,yes,no,no,WhatsApp,2025-03-20
+CUST0291,Meera Sharma,meera.sharma291@example.com,919855640483.0,Horizon Systems,Mumbai,Office Furniture,Customer,Google Ads,77,2026-07-13,2025-10-31,yes,no,yes,no,no,Email,2026-03-25
+CUST0292,Priya Singh,priya.singh292@example.com,919859779341.0,Bluewave Technologies,Coimbatore,Office Furniture,Inactive,Website,96,2026-03-28,,yes,yes,no,no,no,SMS,2025-10-15
+CUST0293,Maya Das,maya.das293@example.com,919897283359.0,Crescent Foods,Kochi,Office Furniture,Customer,Instagram,24,2026-11-11,2025-04-17,yes,yes,no,no,no,Email,2025-07-18
+CUST0294,Vikram Reddy,vikram.reddy294@example.com,919883932305.0,Horizon Systems,Pune,Digital Marketing,No Response,Google Ads,77,2026-11-01,,yes,yes,yes,no,no,SMS,2026-06-02
+CUST0295,Vikram Patel,vikram.patel295@example.com,919867330763.0,Delta Manufacturing,Mumbai,Food Processing Equipment,Inactive,Website,44,2025-01-04,,no,no,yes,no,no,SMS,2025-03-27
+CUST0296,Vikram Iyer,vikram.iyer296@example.com,919836799950.0,Bluewave Technologies,Mumbai,Digital Marketing,Customer,Website,18,2025-12-17,2026-06-21,no,no,no,no,no,WhatsApp,2026-10-27
+CUST0297,Isha Sharma,isha.sharma297@example.com,919854072976.0,Greenfield Education,Hyderabad,E-commerce Solutions,Qualified,LinkedIn,89,2026-11-12,,yes,yes,no,no,no,WhatsApp,2026-08-17
+CUST0298,Priya Singh,priya.singh298@example.com,919851847610.0,Jupiter Logistics,Chennai,Office Furniture,No Response,Email,42,2026-11-06,,yes,yes,yes,no,no,WhatsApp,2025-06-16
+CUST0299,Isha Sharma,isha.sharma299@example.com,919847041839.0,Bluewave Technologies,Kochi,Office Furniture,No Response,Instagram,21,2026-07-02,,yes,yes,yes,no,no,WhatsApp,2026-03-25
+CUST0300,Sanjay Menon,sanjay.menon300@example.com,919817633734.0,Bluewave Technologies,Pune,Education Services,Qualified,Referral,33,2026-01-19,,yes,no,no,no,no,Email,2026-01-08

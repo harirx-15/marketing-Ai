@@ -1,0 +1,21 @@
+﻿Lead ID,Household Size,Current Washing Method,Dishwasher Interest,Demo Attended,Kitchen Renovation Planned,Budget Band,Product Page Visits,Follow-up Requested
+Lead001,4,Hand washing,High,Yes,No,40000-60000,7,Yes
+Lead002,2,Domestic help,Low,No,No,Under 40000,1,No
+Lead003,5,Hand washing,High,Yes,Yes,Above 60000,8,Yes
+Lead004,3,Mixed,Medium,No,No,40000-60000,3,No
+Lead005,4,Hand washing,Medium,Yes,No,40000-60000,5,Yes
+Lead006,1,Hand washing,Low,No,No,Under 40000,0,No
+Lead007,6,Hand washing,High,Yes,Yes,Above 60000,6,Yes
+Lead008,3,Domestic help,Medium,No,Yes,40000-60000,4,Yes
+Lead009,2,Mixed,Low,No,No,Under 40000,2,No
+Lead010,5,Hand washing,High,Yes,No,Above 60000,8,Yes
+Lead011,4,Hand washing,Medium,No,No,40000-60000,4,Yes
+Lead012,2,Domestic help,Low,No,No,40000-60000,1,No
+Lead013,3,Hand washing,High,Yes,Yes,40000-60000,7,Yes
+Lead014,5,Mixed,Medium,No,No,Above 60000,5,No
+Lead015,4,Hand washing,High,No,Yes,Above 60000,6,Yes
+Lead016,1,Mixed,Low,No,No,Under 40000,0,No
+Lead017,6,Hand washing,Medium,Yes,No,40000-60000,5,Yes
+Lead018,3,Domestic help,Medium,Yes,No,Under 40000,3,No
+Lead019,4,Hand washing,High,Yes,Yes,Above 60000,8,Yes
+Lead020,2,Mixed,Medium,No,No,40000-60000,2,No
